@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Interview Coach | Recruitment Journey</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: radial-gradient(circle at top left, #1e293b, #0f172a);
+            min-height: 100vh;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover:not(.locked) {
+            transform: translateY(-5px) scale(1.02);
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .locked {
+            filter: grayscale(0.8) opacity(0.5);
+            cursor: not-allowed !important;
+        }
+
+        .timeline-line {
+            background: linear-gradient(to bottom, #8b5cf6, #3b82f6, #10b981, #f59e0b);
+            opacity: 0.2;
+        }
+
+        .node-pulse {
+            position: relative;
+        }
+
+        .node-pulse::after {
+            content: '';
+            position: absolute;
+            inset: -8px;
+            border-radius: 50%;
+            background: inherit;
+            opacity: 0.4;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 0.4;
+            }
+
+            100% {
+                transform: scale(1.8);
+                opacity: 0;
+            }
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #fff, #94a3b8);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .premium-bg-element {
+            filter: blur(80px);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .active-glow {
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+        }
+
+        .status-badge {
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 9999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Background Decorations -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none">
+        <div
+            class="absolute top-20 left-[10%] w-72 h-72 bg-violet-600/20 rounded-full premium-bg-element animate-float">
+        </div>
+        <div class="absolute bottom-20 right-[10%] w-96 h-96 bg-blue-600/20 rounded-full premium-bg-element animate-float"
+            style="animation-delay: -3s"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container mx-auto px-4 py-16 max-w-6xl relative z-10">
+        <!-- Header -->
+        <header class="text-center mb-16">
+            <div
+                class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full mb-6 border border-white/10">
+                <i data-lucide="sparkles" class="w-4 h-4 text-yellow-400"></i>
+                <span class="text-xs font-semibold tracking-wider uppercase">Your Intelligence Journey</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 gradient-text tracking-tight">Recruitment Process</h1>
+            <p class="text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed">
+                Elevate your career through our structured AI-driven evaluation.
+                Complete each stage to unlock your full potential.
+            </p>
+        </header>
+
+        <!-- Progress Overview -->
+        <div class="mb-16 glass-card rounded-3xl p-8 border border-white/10 max-w-4xl mx-auto">
+            <div class="flex items-center justify-between mb-6">
+                <div>
+                    <span class="text-sm text-slate-400 uppercase tracking-widest font-bold">Current Journey
+                        Status</span>
+                    <div class="text-3xl font-bold mt-1" id="rounds-count-text">0 / 4 Rounds Complete</div>
+                </div>
+                <div class="text-right">
+                    <div class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-blue-400"
+                        id="progress-percent">0%</div>
+                    <span class="text-sm text-slate-400">Mastery Level</span>
+                </div>
+            </div>
+            <div class="h-4 bg-slate-800/50 rounded-full overflow-hidden border border-white/5">
+                <div id="progress-bar"
+                    class="h-full bg-gradient-to-r from-violet-500 via-blue-500 to-emerald-500 rounded-full transition-all duration-1000"
+                    style="width: 0%"></div>
+            </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="relative">
+            <!-- Central Line (Desktop) -->
+            <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 timeline-line -translate-x-1/2"></div>
+            <!-- Side Line (Mobile) -->
+            <div class="md:hidden absolute left-8 top-0 bottom-0 w-1 timeline-line opacity-10"></div>
+
+            <div class="space-y-12 md:space-y-24">
+                <!-- Round 1: Aptitude -->
+                <div class="round-item relative flex flex-col md:flex-row items-center gap-8" id="round-1">
+                    <div class="md:w-1/2 text-left md:text-right order-2 md:order-1">
+                        <div class="glass-card rounded-3xl p-8 cursor-pointer group" onclick="startRound(1)">
+                            <div class="flex items-center gap-4 mb-4 justify-start md:justify-end">
+                                <span class="status-badge bg-blue-500/20 text-blue-400 border border-blue-500/30"
+                                    id="badge-1">
+                                    <i data-lucide="circle" class="w-3 h-3 animate-pulse"></i> Active
+                                </span>
+                                <span class="text-slate-500 text-sm">Round 1</span>
+                            </div>
+                            <h3 class="text-3xl font-bold mb-3 group-hover:text-blue-400 transition-colors">Aptitude
+                                Test</h3>
+                            <p class="text-slate-400 mb-6 leading-relaxed">Evaluation of logical reasoning, quantitative
+                                analysis, and verbal comprehension through adaptive testing.</p>
+                            <div class="flex items-center gap-6 justify-start md:justify-end text-sm text-slate-500">
+                                <span class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4"></i> 45
+                                    Mins</span>
+                                <button
+                                    class="bg-blue-600 hover:bg-blue-500 text-white px-6 py-2 rounded-xl flex items-center gap-2 transition-all font-semibold">
+                                    Start Test <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute left-8 md:static md:w-0 flex justify-center z-20 order-1 md:order-2">
+                        <div id="node-1"
+                            class="w-12 h-12 rounded-full bg-blue-600 border-4 border-slate-900 flex items-center justify-center shadow-[0_0_20px_rgba(37,99,235,0.5)] node-pulse">
+                            <i data-lucide="file-text" class="w-6 h-6 text-white"></i>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 order-3"></div>
+                </div>
+
+                <!-- Round 2: Group Discussion -->
+                <div class="round-item relative flex flex-col md:flex-row items-center gap-8 locked" id="round-2">
+                    <div class="md:w-1/2 order-1"></div>
+                    <div class="absolute left-8 md:static md:w-0 flex justify-center z-20 order-1 md:order-2">
+                        <div id="node-2"
+                            class="w-12 h-12 rounded-full bg-slate-700 border-4 border-slate-900 flex items-center justify-center">
+                            <i data-lucide="users" class="w-6 h-6 text-slate-400"></i>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 text-left order-2 md:order-3">
+                        <div class="glass-card rounded-3xl p-8 cursor-pointer group" onclick="startRound(2)">
+                            <div class="flex items-center gap-4 mb-4">
+                                <span class="text-slate-500 text-sm">Round 2</span>
+                                <span class="status-badge bg-slate-500/20 text-slate-400 border border-slate-500/30">
+                                    <i data-lucide="lock" class="w-3 h-3"></i> Locked
+                                </span>
+                            </div>
+                            <h3 class="text-3xl font-bold mb-3">Group Discussion</h3>
+                            <p class="text-slate-400 mb-6 leading-relaxed">Analysis of communication dynamics,
+                                leadership patterns, and collaborative problem-solving in a group setting.</p>
+                            <div class="flex items-center gap-6 text-sm text-slate-500">
+                                <span class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4"></i> 30
+                                    Mins</span>
+                                <div class="text-slate-600 font-medium italic">Unlocks after Round 1</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Round 3: Technical Round -->
+                <div class="round-item relative flex flex-col md:flex-row items-center gap-8 locked" id="round-3">
+                    <div class="md:w-1/2 text-left md:text-right order-2 md:order-1">
+                        <div class="glass-card rounded-3xl p-8 cursor-pointer group" onclick="startRound(3)">
+                            <div class="flex items-center gap-4 mb-4 justify-start md:justify-end">
+                                <span class="text-slate-500 text-sm">Round 3</span>
+                                <span class="status-badge bg-slate-500/20 text-slate-400 border border-slate-500/30">
+                                    <i data-lucide="lock" class="w-3 h-3"></i> Locked
+                                </span>
+                            </div>
+                            <h3 class="text-3xl font-bold mb-3">Technical Interview</h3>
+                            <p class="text-slate-400 mb-6 leading-relaxed">Deep-dive into core technical competencies,
+                                architectural thinking, and real-world implementation strategies.</p>
+                            <div class="flex items-center gap-6 justify-start md:justify-end text-sm text-slate-500">
+                                <span class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4"></i> 60
+                                    Mins</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute left-8 md:static md:w-0 flex justify-center z-20 order-1 md:order-2">
+                        <div id="node-3"
+                            class="w-12 h-12 rounded-full bg-slate-700 border-4 border-slate-900 flex items-center justify-center">
+                            <i data-lucide="code" class="w-6 h-6 text-slate-400"></i>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 order-3"></div>
+                </div>
+
+                <!-- Round 4: HR Interview -->
+                <div class="round-item relative flex flex-col md:flex-row items-center gap-8 locked" id="round-4">
+                    <div class="md:w-1/2 order-1"></div>
+                    <div class="absolute left-8 md:static md:w-0 flex justify-center z-20 order-1 md:order-2">
+                        <div id="node-4"
+                            class="w-12 h-12 rounded-full bg-slate-700 border-4 border-slate-900 flex items-center justify-center">
+                            <i data-lucide="briefcase" class="w-6 h-6 text-slate-400"></i>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 text-left order-2 md:order-3">
+                        <div class="glass-card rounded-3xl p-8 cursor-pointer group" onclick="startRound(4)">
+                            <div class="flex items-center gap-4 mb-4">
+                                <span class="text-slate-500 text-sm">Round 4</span>
+                                <span class="status-badge bg-slate-500/20 text-slate-400 border border-slate-500/30">
+                                    <i data-lucide="lock" class="w-3 h-3"></i> Locked
+                                </span>
+                            </div>
+                            <h3 class="text-3xl font-bold mb-3">HR & Culture Fit</h3>
+                            <p class="text-slate-400 mb-6 leading-relaxed">Final evaluation of cultural alignment, value
+                                systems, and professional growth trajectory within the organization.</p>
+                            <div class="flex items-center gap-6 text-sm text-slate-500">
+                                <span class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4"></i> 45
+                                    Mins</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-24 text-center text-slate-500 border-t border-white/5 pt-12">
+            <p>© 2026 AI Smart Interview Coach. Powered by Advanced Neural Analytics.</p>
+            <div class="flex justify-center gap-6 mt-6">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Technical Support</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Excellence</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="success-modal"
+        class="fixed inset-0 bg-slate-900/90 backdrop-blur-xl z-50 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-500">
+        <div class="text-center p-12 glass-card rounded-[40px] border-emerald-500/30 max-w-lg mx-auto">
+            <div
+                class="w-24 h-24 bg-emerald-500 rounded-full flex items-center justify-center mx-auto mb-8 shadow-[0_0_50px_rgba(16,185,129,0.4)]">
+                <i data-lucide="trophy" class="w-12 h-12 text-white"></i>
+            </div>
+            <h2 class="text-5xl font-bold mb-4">You've Made It!</h2>
+            <p class="text-emerald-200/70 text-lg mb-8">All interview rounds have been successfully navigated. Our elite
+                panel will contact you shortly.</p>
+            <button onclick="window.location.reload()"
+                class="bg-emerald-600 hover:bg-emerald-500 text-white px-10 py-4 rounded-2xl font-bold transition-all">
+                Restart The Journey
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide
+        lucide.createIcons();
+
+        // State Management
+        let currentRound = 1;
+        let completedRounds = JSON.parse(localStorage.getItem('completed_rounds')) || [];
+
+        function updateUI() {
+            // Update progress
+            const progress = (completedRounds.length / 4) * 100;
+            document.getElementById('progress-bar').style.width = progress + '%';
+            document.getElementById('progress-percent').innerText = Math.round(progress) + '%';
+            document.getElementById('rounds-count-text').innerText = `${completedRounds.length} / 4 Rounds Complete`;
+
+            // Update each round
+            for (let i = 1; i <= 4; i++) {
+                const item = document.getElementById(`round-${i}`);
+                const node = document.getElementById(`node-${i}`);
+                const badge = document.getElementById(`badge-${i}`);
+
+                if (completedRounds.includes(i)) {
+                    // Completed
+                    item.classList.remove('locked');
+                    node.className = "w-12 h-12 rounded-full bg-emerald-600 border-4 border-slate-900 flex items-center justify-center shadow-[0_0_20px_rgba(16,185,129,0.5)]";
+                    node.innerHTML = '<i data-lucide="check-circle-2" class="w-6 h-6 text-white"></i>';
+                    if (badge) {
+                        badge.className = "status-badge bg-emerald-500/20 text-emerald-400 border border-emerald-500/30";
+                        badge.innerHTML = '<i data-lucide="check-circle-2" class="w-3 h-3"></i> Passed';
+                    }
+                } else if (i === completedRounds.length + 1) {
+                    // Active
+                    item.classList.remove('locked');
+                    node.className = "w-12 h-12 rounded-full bg-blue-600 border-4 border-slate-900 flex items-center justify-center shadow-[0_0_20px_rgba(37,99,235,0.5)] node-pulse";
+                    node.innerHTML = getIconForRound(i);
+                    if (badge) {
+                        badge.className = "status-badge bg-blue-500/20 text-blue-400 border border-blue-500/30";
+                        badge.innerHTML = '<i data-lucide="circle" class="w-3 h-3 animate-pulse"></i> Active';
+                    }
+                } else {
+                    // Locked
+                    item.classList.add('locked');
+                    node.className = "w-12 h-12 rounded-full bg-slate-700 border-4 border-slate-900 flex items-center justify-center";
+                    node.innerHTML = getIconForRound(i, true);
+                    if (badge) {
+                        badge.className = "status-badge bg-slate-500/20 text-slate-400 border border-slate-500/30";
+                        badge.innerHTML = '<i data-lucide="lock" class="w-3 h-3"></i> Locked';
+                    }
+                }
+            }
+            lucide.createIcons();
+
+            if (completedRounds.length === 4) {
+                const modal = document.getElementById('success-modal');
+                modal.classList.remove('opacity-0', 'pointer-events-none');
+            }
+        }
+
+        function getIconForRound(i, locked = false) {
+            const color = locked ? 'text-slate-400' : 'text-white';
+            switch (i) {
+                case 1: return `<i data-lucide="file-text" class="w-6 h-6 ${color}"></i>`;
+                case 2: return `<i data-lucide="users" class="w-6 h-6 ${color}"></i>`;
+                case 3: return `<i data-lucide="code" class="w-6 h-6 ${color}"></i>`;
+                case 4: return `<i data-lucide="briefcase" class="w-6 h-6 ${color}"></i>`;
+            }
+        }
+
+        function startRound(id) {
+            if (id > completedRounds.length + 1) return; // Locked
+
+            // Mapping to app modes
+            const modes = {
+                1: 'aptitude',
+                2: 'premium',
+                3: 'video',
+                4: 'text'
+            };
+
+            let url = `app.html?mode=${modes[id]}`;
+            if (id === 4) url += '&personality=hr';
+
+            window.location.href = url;
+        }
+
+        // Initialize UI
+        updateUI();
+    </script>
+</body>
+
+</html>

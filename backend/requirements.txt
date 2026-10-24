@@ -1,0 +1,23 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+pandas
+scikit-learn
+spacy
+librosa
+opencv-python
+mediapipe
+pydantic
+openai
+# transformers
+# torch
+python-dotenv
+language-tool-python
+textblob
+pymongo
+langgraph
+langchain-google-genai
+google-generativeai
+beautifulsoup4
+chromadb

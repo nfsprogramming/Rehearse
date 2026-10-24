@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interviewer Portal Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="corporate-body">
+
+    <div class="admin-card">
+        <div class="admin-header">
+            <div class="admin-logo">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <span>Restricted Access</span>
+            <h2>Interviewer Portal</h2>
+        </div>
+
+        <form id="interviewerLoginForm"
+            onsubmit="event.preventDefault(); window.location.href='app.html?mode=interviewer'">
+            <div class="input-group">
+                <label for="adminId" style="color: #94a3b8;">Admin ID / Email</label>
+                <input type="text" id="adminId" class="neon-input" placeholder="INT-2024-X" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password" style="color: #94a3b8;">Secure Access Token</label>
+                <input type="password" id="password" class="neon-input" placeholder="••••••••••••" required>
+            </div>
+
+            <button type="submit" class="login-btn neon-btn">
+                <i class="fa-solid fa-lock" style="margin-right: 8px;"></i> Authenticate
+            </button>
+        </form>
+
+        <div class="secure-badge">
+            <i class="fa-solid fa-check-circle"></i>
+            <span>256-bit End-to-End Encryption</span>
+        </div>
+    </div>
+
+</body>
+
+</html>
