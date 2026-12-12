@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Interview Coach</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <nav class="top-nav">
+        <div class="logo">
+            <span class="icon">🤖</span> AI Coach
+        </div>
+        <!-- controls removed -->
+    </nav>
+
+    <!-- Main Layout -->
+    <div class="app-layout">
+
+        <!-- Left: Interviewer View -->
+        <div class="interviewer-pane">
+            <div class="avatar-container" id="avatar-container">
+                <!-- Canvas for Lip Sync Animation -->
+                <canvas id="avatar-canvas"></canvas>
+                <!-- Hidden Source Images -->
+                <img src="assets/avatar_male.jpg" id="src-male" style="display:none">
+                <img src="assets/avatar_female.jpg" id="src-female" style="display:none">
+
+                <div class="speaking-ring"></div>
+                <!-- Controls Overlay -->
+                <div class="status-overlay">
+                    <span id="ai-status">Ready</span>
+                </div>
+            </div>
+
+            <div class="question-display">
+                <h3 id="current-question-header">Current Question</h3>
+                <p id="current-question-text" class="typewriter">Select a mode to begin...</p>
+            </div>
+        </div>
+
+        <!-- Right: User Interaction Area -->
+        <div class="user-pane">
+
+            <!-- Mode Tabs -->
+            <div class="mode-tabs">
+                <button class="mode-btn active" onclick="switchTab('text')">📝 Text</button>
+                <button class="mode-btn" onclick="switchTab('audio')">🎤 Voice</button>
+                <button class="mode-btn" onclick="switchTab('video')">🎥 Video</button>
+                <button class="mode-btn" onclick="switchTab('aptitude')">🧠 Aptitude</button>
+                <button class="mode-btn" onclick="switchTab('premium')">💎 Premium</button>
+            </div>
+
+            <!-- LIVE DASHBOARD (New) -->
+            <div id="live-dashboard" class="live-dashboard hidden">
+                <div class="live-stats-row">
+                    <div class="stat-box">
+                        <small>Confidence</small>
+                        <div class="progress-bar">
+                            <div id="live-confidence" style="width: 50%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <small>Emotion</small>
+                        <span id="live-emotion">Neutral</span>
+                    </div>
+                    <div class="stat-box wide">
+                        <small>Live Transcript</small>
+                        <div id="live-transcript" class="scrolling-text">Listening...</div>
+                    </div>
+                </div>
+                <!-- Mini Real-time Graph -->
+                <div class="live-graph-wrapper">
+                    <canvas id="liveEmotionChart" height="50"></canvas>
+                </div>
+            </div>
+
+            <!-- QUESTION TIMELINE (New) -->
+            <div id="question-timeline" class="timeline-container hidden">
+                <h4>Session Timeline</h4>
+                <ul id="timeline-list">
+                    <!-- Items like: <li><span>Q1: System Design</span> <span class="badge pass">Pass</span></li> -->
+                </ul>
+            </div>
+
+            <!-- Content Area -->
+            <div id="interaction-content">
+
+                <!-- Text Mode -->
+                <section id="text-section" class="tab-content active">
+                    <div class="input-card">
+                        <textarea id="text-answer" placeholder="Type your answer here..."></textarea>
+                        <button onclick="analyzeText()" class="action-btn">Send Answer</button>
+                    </div>
+                </section>
+
+                <!-- Audio Mode -->
+                <section id="audio-section" class="tab-content">
+                    <div class="visualizer-container">
+                        <div class="wave" id="audio-wave"></div>
+                    </div>
+                    <div class="controls-row">
+                        <button id="record-btn" onclick="toggleRecording()" class="action-btn record">
+                            � Start Speaking
+                        </button>
+                        <button id="audio-analyze-btn" onclick="analyzeAudio()" class="action-btn secondary" disabled>
+                            Analyze
+                        </button>
+                    </div>
+                    <audio id="audio-playback" controls></audio>
+                </section>
+
+                <!-- Video Mode -->
+                <section id="video-section" class="tab-content">
+                    <div class="user-video-wrapper">
+                        <video id="video-preview" autoplay muted></video>
+                        <div class="rec-dot hidden"></div>
+                    </div>
+                    <div class="controls-row">
+                        <button id="video-record-btn" onclick="toggleVideoRecording()" class="action-btn record">
+                            🎥 Start Camera
+                        </button>
+                        <button id="video-analyze-btn" onclick="analyzeVideo()" class="action-btn secondary" disabled>
+                            Analyze
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Aptitude Mode -->
+                <section id="aptitude-section" class="tab-content">
+                    <div class="aptitude-intro">
+                        <p>Challenge your logic skills.</p>
+                        <button onclick="loadAptitudeQuestions()" class="action-btn">Start Test</button>
+                    </div>
+                    <div id="aptitude-container"></div>
+                </section>
+
+                <!-- PREMIUM SECTION (New) -->
+                <section id="premium-section" class="tab-content">
+                    <div class="premium-grid">
+                        <!-- Resume Scan -->
+                        <div class="premium-card">
+                            <h3>📄 Resume Scan</h3>
+                            <input type="file" id="resume-file" accept=".pdf,.txt,.docx" hidden
+                                onchange="analyzeResume(this)">
+                            <button onclick="document.getElementById('resume-file').click()"
+                                class="action-btn secondary">Upload Resume</button>
+                            <div id="resume-result" class="premium-result"></div>
+                        </div>
+
+                        <!-- Dress Code -->
+                        <div class="premium-card">
+                            <h3>👔 Dress Code Check</h3>
+                            <button onclick="checkDressCode()" class="action-btn secondary">Analyze Camera</button>
+                            <div id="dress-result" class="premium-result"></div>
+                        </div>
+
+                        <!-- Group Discussion -->
+                        <div class="premium-card gd-card">
+                            <h3>🗣️ Group Discussion</h3>
+                            <select id="gd-topic-select" class="action-btn secondary"
+                                style="width: 100%; margin-bottom: 10px; background: #0f172a; border-color: #334155;">
+                                <option value="impact_of_social_media">The Impact of Social Media</option>
+                                <option value="connecting_people">Is Social Media Connecting People?</option>
+                                <option value="tobacco_ban">Tobacco must be banned (Yes/No)</option>
+                                <option value="mars_mission">India's Mars Mission: Success or Waste?</option>
+                                <option value="ev_readiness">Electric Vehicles: Is India Ready?</option>
+                                <option value="walmart_flipkart">Walmart-Flipkart Deal: Economy Impact</option>
+                                <option value="engineers_disaster_mgmt">Role of Engineers in Disaster Mgmt</option>
+                                <option value="creativity_vs_efficiency">Creativity vs Efficiency</option>
+                                <option value="double_farmers_income">Can India Double Farmers' Income?</option>
+                                <option value="climate_summit_resolutions">Climate Change Summit Resolutions</option>
+                                <option value="gold_monetization">Gold Monetization Scheme</option>
+                                <option value="regional_languages">Are Regional Languages Fading Out?</option>
+                                <option value="triple_talaq">Triple Talaq: Ban & Significance</option>
+                                <option value="gst_rate_reduction">Will GST Rate Reduction Boost Growth?</option>
+                                <option value="gst_one_nation">GST: One Nation, One Tax?</option>
+                                <option value="make_in_india_vs_for_india">Make in India vs Make for India</option>
+                                <option value="black_money">Black Money: Impact & Measures</option>
+                                <option value="future_of_sports">The Future of Sports in India</option>
+                                <option value="future_of_crypto">Future of Cryptocurrencies</option>
+                                <option value="future_of_cashless">Future of Cashless Currency</option>
+                                <option value="cashless_economy_merits">Merits and Demerits of Cashless Economy</option>
+                                <option value="demonetisation_success">Demonetisation: Success or Failure?</option>
+                                <option value="demonetisation_clothes">Demonetisation: Uprooting Corruption or Just
+                                    Changing Clothes?</option>
+                                <option value="demonetisation_common_people">Demonetisation: Affected Common People more
+                                    than Black Money Holders?</option>
+                                <option value="education_as_business">Is Education a Business?</option>
+                                <option value="digital_vs_traditional_education">Digital vs Traditional Education
+                                </option>
+                                <option value="tech_jobs_impact">Technology: Create or Kill Jobs?</option>
+                                <option value="aadhaar_mandatory">Aadhaar: Mandatory for all services?</option>
+                                <option value="aadhaar_security">Is the Aadhaar Database Secure?</option>
+                                <option value="digital_india_benefits">Who benefits from Digital India?</option>
+                                <option value="facebook_content_policy">Facebook: Content removal policy clarification
+                                </option>
+                                <option value="problems_unite_religion_divides">Problems Unite Us, Religion Divides Us
+                                </option>
+                                <option value="eq_or_iq">EQ or IQ: Which is more important?
+                                </option>
+                                <option value="economic_growth_vs_ecology">Economic Growth vs Ecological Protection
+                                </option>
+                                <option value="digital_payment_security">Are digital payments secure enough for the
+                                    cashless economy?
+                                </option>
+                                <option value="gst_bill_failure_impact">Non execution of GST bill might herald end of
+                                    present government
+                                </option>
+                                <option value="youth_in_politics">Youth in Politics</option>
+                                <option value="chinese_vs_indian_goods">Chinese Goods vs Indian Goods</option>
+                                <option value="education_system_reform">Should we change the present education system?
+                                </option>
+                                <option value="compulsory_attendance">Compulsory Attendance in College</option>
+                                <option value="political_parties_tax_exemption">Tax Exemption for Political Parties
+                                </option>
+                                <option value="one_india_one_election">One India One Election</option>
+                                <option value="india_manufacturing_hub">Making India a Manufacturing Hub</option>
+                                <option value="polythene_bags_ban">Ban on Polythene Bags</option>
+                                <option value="smart_cities">Do we really need Smart Cities?</option>
+                                <option value="impact_of_technology_on_jobs">Impact of Technology on Jobs</option>
+                                <option value="technology_in_banking">Role of Technology in Banking Sector</option>
+                                <option value="reliance_jio_sustainability">Is Reliance Jio Sustainable?</option>
+                                <option value="india_hosting_olympics">Can India Host the Olympics?</option>
+                            </select>
+                            <button id="gd-start-btn" onclick="startGD()" class="action-btn secondary"
+                                style="width: 100%;">Start Room</button>
+
+                            <div id="gd-chat-container" class="gd-chat hidden">
+                                <div id="gd-messages" class="gd-messages"></div>
+                                <div class="gd-input-row">
+                                    <input type="text" id="gd-user-input" placeholder="Enter your point...">
+                                    <button onclick="sendGDMessage()" class="action-btn">Send</button>
+                                </div>
+                                <button onclick="endGD()" class="action-btn secondary danger-btn"
+                                    style="margin-top:10px; width:100%">End & Analyze</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- History View (Hidden by default) -->
+                <section id="history-section" class="tab-content">
+                    <div id="history-list" class="history-list">Loading...</div>
+                </section>
+
+            </div>
+
+            <!-- Feedback / Results Panel (Slide up or static) -->
+            <div id="results-area" class="results-panel hidden">
+                <div class="score-header">
+                    <div class="score-circle">
+                        <span id="score-value">0</span>
+                    </div>
+                    <div class="feedback-summary">
+                        <h4>Feedback</h4>
+                        <p id="feedback-text">...</p>
+                    </div>
+                </div>
+                <div class="charts-row">
+                    <div class="chart-wrapper">
+                        <canvas id="scoreChart"></canvas>
+                    </div>
+                    <div id="metrics-list" class="metrics-grid-small"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Final Report Modal (Hidden) -->
+    <div id="report-modal" class="modal hidden">
+        <div class="modal-content" id="final-report">
+            <div class="report-header">
+                <h2>Interview Performance Report</h2>
+                <div id="overall-badge" class="badge">PENDING</div>
+            </div>
+
+            <div class="report-grid">
+                <!-- Scores -->
+                <div class="report-card">
+                    <h3>🏆 Scores</h3>
+                    <div class="score-item"><span>Communication:</span> <span id="rep-comm">0/100</span></div>
+                    <div class="score-item"><span>Technical:</span> <span id="rep-tech">0/100</span></div>
+                    <div class="score-item"><span>Confidence:</span> <span id="rep-conf">0/100</span></div>
+                    <div class="score-item"><span>Expressions:</span> <span id="rep-face">0/100</span></div>
+                    <div class="score-item"><span>Eye Contact:</span> <span id="rep-eye">0/100</span></div>
+                    <div class="score-item"><span>Stress Index:</span> <span id="rep-stress">Low</span></div>
+                </div>
+
+                <!-- Analysis visualization -->
+                <div class="report-card">
+                    <h3>📊 Analysis</h3>
+                    <canvas id="reportChart"></canvas>
+                </div>
+            </div>
+
+            <div class="feedback-section">
+                <h3>💡 AI Feedback</h3>
+                <p id="rep-feedback">No data yet.</p>
+            </div>
+
+            <div class="report-actions">
+                <button onclick="closeReport()" class="action-btn secondary">Close</button>
+                <button onclick="downloadPDF()" class="action-btn">📥 Download PDF</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

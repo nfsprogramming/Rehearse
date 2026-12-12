@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interviewer Portal Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="corporate-body">
+
+    <div class="admin-card">
+        <div class="admin-header">
+            <div class="admin-logo">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <span>Restricted Access</span>
+            <h2>Interviewer Portal</h2>
+        </div>
+
+        <form id="interviewerLoginForm">
+            <div class="input-group">
+                <label for="adminId" style="color: #94a3b8;">Admin ID / Email</label>
+                <input type="email" id="adminId" class="neon-input" placeholder="interviewer@example.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password" style="color: #94a3b8;">Secure Access Password</label>
+                <input type="password" id="password" class="neon-input" placeholder="••••••••••••" required>
+            </div>
+
+            <p id="authError" style="color: #ef4444; font-size: 0.85rem; margin-bottom: 0.75rem; display: none;"></p>
+
+            <button type="submit" class="login-btn neon-btn">
+                <i class="fa-solid fa-lock" style="margin-right: 8px;"></i> Authenticate
+            </button>
+        </form>
+
+        <div class="secure-badge">
+            <i class="fa-solid fa-check-circle"></i>
+            <span>TLS / PBKDF2-SHA256 Protected</span>
+        </div>
+    </div>
+    <script>
+        const apiBase = window.BACKEND_URL || (window.location.protocol === 'file:' ? 'http://127.0.0.1:8000' : '');
+        document.getElementById('interviewerLoginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const errEl = document.getElementById('authError');
+            errEl.style.display = 'none';
+            const email = document.getElementById('adminId').value.trim();
+            const password = document.getElementById('password').value;
+            try {
+                const res = await fetch(apiBase + '/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, password })
+                });
+                const data = await res.json();
+                if (!res.ok || data.role !== 'interviewer') {
+                    errEl.textContent = data.detail || 'Interviewer credentials required';
+                    errEl.style.display = 'block';
+                    return;
+                }
+                sessionStorage.setItem('auth_token', data.access_token);
+                sessionStorage.setItem('user_role', data.role);
+                window.location.href = 'app.html?mode=interviewer';
+            } catch (err) {
+                errEl.textContent = 'Unable to reach authentication server.';
+                errEl.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+
+</html>
