@@ -1,0 +1,60 @@
+services:
+  frontend:
+    build:
+      context: ./frontend_web
+    ports:
+      - "8080:8080"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+  backend:
+    build:
+      context: ./backend
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - TRUST_PROXY=true
+      - MONGO_URI=mongodb://${MONGO_INITDB_ROOT_USERNAME:-coach_admin}:${MONGO_INITDB_ROOT_PASSWORD:?set MONGO_INITDB_ROOT_PASSWORD in .env}@mongodb:27017/${MONGO_DB_NAME:-interview_coach_ai}?authSource=admin
+      - MONGO_DB_NAME=${MONGO_DB_NAME:-interview_coach_ai}
+      - SQLITE_DB_PATH=/app/data_store/interview_coach.db
+      - VIDEO_STORAGE_DIR=/app/stored_videos
+    volumes:
+      - sqlite_data:/app/data_store
+      - video_data:/app/stored_videos
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+  mongodb:
+    image: mongo:7.0
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=${MONGO_INITDB_ROOT_USERNAME:-coach_admin}
+      - MONGO_INITDB_ROOT_PASSWORD=${MONGO_INITDB_ROOT_PASSWORD:?set MONGO_INITDB_ROOT_PASSWORD in .env}
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  mongo_data:
+  sqlite_data:
+  video_data:

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Interview Coach</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="styles.css?v=5">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="theme.css?v=5">
+    <link rel="stylesheet" href="night.css?v=9">
+</head>
+
+<body class="shell" data-view="text">
+    <nav class="rail">
+        <b>Rehearse</b>
+        <a href="index.html" id="nav-journey">Journey</a>
+        <a href="app.html?mode=resume" id="nav-resume">Resume</a>
+        <a href="app.html?mode=history" id="nav-history">Reports</a>
+        <span class="rail-spacer"></span>
+        <a href="login_selection.html" class="rail-signout">Sign out</a>
+    </nav>
+
+    <div class="workspace-shell">
+        <header class="round-header">
+            <div class="round-header-left">
+                <div class="round-meta">
+                    <a href="index.html" class="back-link">&larr; Back to Journey</a>
+                    <span class="round-pill" id="round-pill">Round</span>
+                </div>
+                <h1 id="round-title">Interview Workspace</h1>
+                <p id="round-subtitle">Complete this round to unlock the next door.</p>
+            </div>
+            <div id="round-header-action"></div>
+        </header>
+
+        <div id="round-locked-card" class="round-locked-card hidden"></div>
+
+        <div class="app-layout">
+            <!-- Left: Interviewer View (only shown for interview rounds: text, audio, video) -->
+            <div class="interviewer-pane">
+                <div class="avatar-container" id="avatar-container">
+                    <canvas id="avatar-canvas"></canvas>
+                    <img src="assets/avatar_male.jpg" id="src-male" style="display:none" alt="">
+                    <img src="assets/avatar_female.jpg" id="src-female" style="display:none" alt="">
+                    <div class="speaking-ring"></div>
+                    <div class="status-overlay">
+                        <span id="ai-status">Ready</span>
+                    </div>
+                </div>
+
+                <div class="question-display">
+                    <h3 id="current-question-header">Current Question</h3>
+                    <p id="current-question-text">Select a round to begin.</p>
+                </div>
+            </div>
+
+            <!-- Right / Main: Focused Active Section -->
+            <div class="user-pane">
+                <!-- Open-practice tabs (hidden in focused door views) -->
+                <div class="mode-tabs">
+                    <button type="button" class="mode-btn" onclick="switchTab('text')">Text</button>
+                    <button type="button" class="mode-btn" onclick="switchTab('audio')">Voice</button>
+                    <button type="button" class="mode-btn" onclick="switchTab('video')">Video</button>
+                </div>
+
+                <!-- Live Dashboard (only shown while actively recording audio/video) -->
+                <div id="live-dashboard" class="live-dashboard hidden">
+                    <div class="live-stats-row">
+                        <div class="stat-box">
+                            <small>Confidence</small>
+                            <span id="live-confidence">After analysis</span>
+                        </div>
+                        <div class="stat-box">
+                            <small>Emotion</small>
+                            <span id="live-emotion">After analysis</span>
+                        </div>
+                        <div class="stat-box wide">
+                            <small>Live Transcript</small>
+                            <div id="live-transcript" class="scrolling-text">Listening...</div>
+                        </div>
+                    </div>
+                    <div class="live-graph-wrapper">
+                        <canvas id="liveEmotionChart" height="50"></canvas>
+                    </div>
+                </div>
+
+                <!-- Question Timeline (hidden when empty) -->
+                <div id="question-timeline" class="timeline-container hidden">
+                    <h4>Session Timeline</h4>
+                    <ul id="timeline-list"></ul>
+                </div>
+
+                <div id="interaction-content">
+                    <!-- ROUND 1: Aptitude ONLY -->
+                    <section id="aptitude-section" class="tab-content">
+                        <div class="aptitude-intro" id="aptitude-intro">
+                            <div class="apt-intro-copy">
+                                <p><strong>Aptitude Practice Bank</strong></p>
+                                <p id="apt-bank-meta" style="font-size:14px;margin-top:4px;color:var(--soft);">201 verified questions across Quantitative, Logical, Verbal &amp; Data Interpretation. Score at least 67% to unlock Group Talk.</p>
+                            </div>
+                            <div class="apt-controls">
+                                <div class="gd-field">
+                                    <label for="apt-category-select">Section</label>
+                                    <select id="apt-category-select">
+                                        <option value="all">All Sections (Mixed)</option>
+                                        <option value="quantitative">Quantitative Aptitude</option>
+                                        <option value="logical">Logical Reasoning</option>
+                                        <option value="verbal">Verbal Ability</option>
+                                        <option value="data_interpretation">Data Interpretation</option>
+                                    </select>
+                                </div>
+                                <div class="gd-field">
+                                    <label for="apt-count-select">Questions</label>
+                                    <select id="apt-count-select">
+                                        <option value="5">5 questions</option>
+                                        <option value="10" selected>10 questions</option>
+                                        <option value="20">20 questions</option>
+                                    </select>
+                                </div>
+                                <button type="button" onclick="loadAptitudeQuestions()" class="action-btn">Start Aptitude Test</button>
+                            </div>
+                        </div>
+                        <div id="apt-progress-wrap" class="apt-progress hidden">
+                            <span id="apt-progress-text">0 of 3 answered</span>
+                            <div class="apt-progress-bar">
+                                <div id="apt-progress-fill" class="apt-progress-fill"></div>
+                            </div>
+                        </div>
+                        <div id="aptitude-container"></div>
+                        <div class="round-footer" id="apt-next-footer">
+                            <span class="round-footer-note" id="apt-next-note">Score at least 2 of 3 to unlock Group Talk.</span>
+                            <button type="button" class="action-btn" id="apt-next-btn" disabled onclick="location.href='app.html?mode=gd'">Continue to Group Talk &rarr;</button>
+                        </div>
+                    </section>
+
+                    <!-- ROUND 2: Group Discussion ONLY -->
+                    <section id="gd-section" class="tab-content">
+                        <div class="gd-room-card">
+                            <div class="gd-field">
+                                <label for="gd-topic-select">Discussion topic</label>
+                                <select id="gd-topic-select">
+                                    <option value="impact_of_social_media">The Impact of Social Media</option>
+                                </select>
+                            </div>
+
+                            <div class="gd-actions">
+                                <button type="button" id="gd-start-btn" onclick="startGD()" class="action-btn">Start Room</button>
+                                <button type="button" id="gd-sample-btn" class="action-btn secondary">Watch sample discussion</button>
+                            </div>
+
+                            <div id="gd-chat-container" class="hidden">
+                                <div id="gd-messages"></div>
+                                <div class="gd-input-row">
+                                    <input type="text" id="gd-user-input" placeholder="Enter your point...">
+                                    <button type="button" onclick="sendGDMessage()" class="action-btn">Send</button>
+                                </div>
+                                <div class="gd-chat-footer">
+                                    <button type="button" onclick="endGD()" class="action-btn danger-btn">End &amp; Analyze</button>
+                                </div>
+                            </div>
+
+                            <div class="round-footer" id="gd-next-footer">
+                                <span class="round-footer-note" id="gd-next-note">Pass End &amp; Analyze (over 75) to unlock Technical.</span>
+                                <button type="button" class="action-btn" id="gd-next-btn" disabled onclick="location.href='app.html?mode=video'">Continue to Technical &rarr;</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- ROUND 3: Technical (Video) -->
+                    <section id="video-section" class="tab-content">
+                        <div class="user-video-wrapper">
+                            <video id="video-preview" autoplay muted playsinline></video>
+                            <div class="rec-dot hidden"></div>
+                        </div>
+                        <div class="controls-row">
+                            <button type="button" id="video-record-btn" onclick="toggleVideoRecording()" class="action-btn record">
+                                Start Camera
+                            </button>
+                            <button type="button" id="video-analyze-btn" onclick="analyzeVideo()" class="action-btn secondary" disabled>
+                                Analyze Recording
+                            </button>
+                        </div>
+                        <div id="video-status" class="inline-notice hidden"></div>
+                        <div class="round-footer" id="video-next-footer">
+                            <span class="round-footer-note" id="video-next-note">Pass camera analysis (over 75) to unlock HR &amp; Culture.</span>
+                            <button type="button" class="action-btn" id="video-next-btn" disabled onclick="location.href='app.html?mode=text&personality=hr'">Continue to HR &amp; Culture &rarr;</button>
+                        </div>
+                    </section>
+
+                    <!-- ROUND 4: HR & Culture (Text) -->
+                    <section id="text-section" class="tab-content">
+                        <div class="input-card">
+                            <textarea id="text-answer" placeholder="Structure your answer with Situation, Task, Action, and Result..."></textarea>
+                            <div class="input-card-footer">
+                                <span class="count" id="wc">0 words</span>
+                                <button type="button" onclick="analyzeText()" class="action-btn">Send Answer</button>
+                            </div>
+                        </div>
+                        <div class="guide">
+                            <div><b>Situation</b>Where were you and what happened?</div>
+                            <div><b>Task</b>What goal or challenge did you own?</div>
+                            <div><b>Action</b>What specific steps did you take?</div>
+                            <div><b>Result</b>What measurable outcome changed?</div>
+                        </div>
+                        <div class="round-footer" id="text-next-footer">
+                            <span class="round-footer-note" id="text-next-note">Pass your STAR answer (over 75) to complete the journey.</span>
+                            <button type="button" class="action-btn" id="text-next-btn" disabled onclick="location.href='index.html'">Back to Journey &rarr;</button>
+                        </div>
+                    </section>
+
+                    <!-- Voice Practice -->
+                    <section id="audio-section" class="tab-content">
+                        <div class="visualizer-container">
+                            <div class="wave" id="audio-wave"></div>
+                        </div>
+                        <div class="controls-row">
+                            <button type="button" id="record-btn" onclick="toggleRecording()" class="action-btn record">
+                                Start Speaking
+                            </button>
+                            <button type="button" id="audio-analyze-btn" onclick="analyzeAudio()" class="action-btn secondary" disabled>
+                                Analyze Recording
+                            </button>
+                        </div>
+                        <audio id="audio-playback" controls style="margin-top:14px;width:100%;"></audio>
+                        <div id="audio-status" class="inline-notice hidden"></div>
+                    </section>
+
+                    <!-- DEDICATED TOOL: Resume Analyser -->
+                    <section id="resume-section" class="tab-content">
+                        <div class="resume-layout">
+                            <div class="resume-card">
+                                <div id="resume-dropzone" class="resume-dropzone"
+                                    onclick="document.getElementById('resume-file').click()"
+                                    role="button" tabindex="0">
+                                    <strong>Click to upload your resume or drag it here</strong>
+                                    <span>Supports PDF, DOCX, TXT, and MD (up to 5 MB)</span>
+                                    <div id="resume-file-name" class="resume-file-name hidden"></div>
+                                </div>
+                                <input type="file" id="resume-file" accept=".pdf,.txt,.docx,.md" hidden>
+
+                                <div class="resume-form-grid">
+                                    <div class="gd-field">
+                                        <label for="resume-role-select">Target role</label>
+                                        <select id="resume-role-select">
+                                            <option value="software_engineer">Software Engineer</option>
+                                            <option value="data_scientist">Data Scientist</option>
+                                            <option value="ai_ml">AI / ML Engineer</option>
+                                            <option value="product_manager">Product Manager</option>
+                                            <option value="accounting">Accounting / Finance</option>
+                                            <option value="sales">Sales</option>
+                                            <option value="banking">Banking</option>
+                                            <option value="hr">Human Resources</option>
+                                            <option value="general">General</option>
+                                        </select>
+                                    </div>
+                                    <div class="gd-field">
+                                        <label for="resume-jd">Job description (optional)</label>
+                                        <textarea id="resume-jd" placeholder="Paste a job description to check keyword match and missing skills..."></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="resume-actions">
+                                    <p id="resume-error" class="resume-error hidden"></p>
+                                    <button type="button" id="resume-analyze-btn" class="action-btn" onclick="submitResumeAnalysis()">Analyze Resume</button>
+                                </div>
+                            </div>
+
+                            <div id="resume-result" class="resume-panel hidden"></div>
+                        </div>
+                    </section>
+
+                    <!-- Reports & Analytics -->
+                    <section id="history-section" class="tab-content">
+                        <div class="reports-toolbar">
+                            <button type="button" id="sample-report-btn" class="action-btn secondary">See a sample report</button>
+                        </div>
+                        <div id="history-list" class="history-list">Loading...</div>
+                    </section>
+                </div>
+
+                <!-- Results Panel -->
+                <div id="results-area" class="results-panel hidden">
+                    <div class="score-header">
+                        <div class="score-circle"><span id="score-value">0</span></div>
+                        <div class="feedback-summary">
+                            <h4>Feedback</h4>
+                            <p id="feedback-text">...</p>
+                        </div>
+                    </div>
+                    <div class="charts-row">
+                        <div class="chart-wrapper"><canvas id="scoreChart"></canvas></div>
+                        <div id="metrics-list" class="metrics-grid-small"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Final Report Modal -->
+    <div id="report-modal" class="modal hidden">
+        <div class="modal-content" id="final-report">
+            <div class="report-header">
+                <h2>Interview Performance Report</h2>
+                <div id="overall-badge" class="badge">PENDING</div>
+            </div>
+
+            <div class="report-grid">
+                <div class="report-card">
+                    <h3>Scores</h3>
+                    <div class="score-item"><span>Communication</span><span id="rep-comm">0/100</span></div>
+                    <div class="score-item"><span>Technical</span><span id="rep-tech">0/100</span></div>
+                    <div class="score-item"><span>Confidence</span><span id="rep-conf">0/100</span></div>
+                    <div class="score-item"><span>Expressions</span><span id="rep-face">0/100</span></div>
+                    <div class="score-item"><span>Eye Contact</span><span id="rep-eye">0/100</span></div>
+                    <div class="score-item"><span>Stress Index</span><span id="rep-stress">Low</span></div>
+                </div>
+
+                <div class="report-card">
+                    <h3>Analysis</h3>
+                    <canvas id="reportChart"></canvas>
+                </div>
+            </div>
+
+            <div class="feedback-section">
+                <h3>Feedback</h3>
+                <p id="rep-feedback">No data yet.</p>
+            </div>
+
+            <div class="report-actions">
+                <button type="button" onclick="closeReport()" class="action-btn secondary">Close</button>
+                <button type="button" onclick="downloadPDF()" class="action-btn">Download PDF</button>
+                <button type="button" id="report-next-btn" class="action-btn hidden"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="config.js?v=1"></script>
+    <script src="script.js?v=7"></script>
+    <script src="demo.js?v=5"></script>
+    <script>
+        document.getElementById('text-answer').addEventListener('input', e => {
+            const n = e.target.value.trim().split(/\s+/).filter(Boolean).length;
+            document.getElementById('wc').textContent = n + (n === 1 ? ' word' : ' words');
+        });
+    </script>
+    <script src="night.js?v=9"></script>
+</body>
+
+</html>

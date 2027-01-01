@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Smart Interview Coach</title>
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="theme.css?v=9">
+<link rel="stylesheet" href="night.css?v=9">
+</head>
+<body class="shell">
+<nav class="rail">
+  <b>Rehearse</b>
+  <a href="index.html" class="on">Journey</a>
+  <a href="app.html?mode=resume">Resume</a>
+  <a href="app.html?mode=history">Reports</a>
+  <a href="admin.html" id="nav-admin" class="hidden">Admin Panel</a>
+  <span class="rail-spacer"></span>
+  <a href="login_selection.html" class="rail-signout">Sign out</a>
+</nav>
+<main class="home">
+  <div class="home-header">
+    <div>
+      <h1>Four doors to your offer</h1>
+      <p id="count"></p>
+    </div>
+    <span class="role-chip" id="role-chip"></span>
+  </div>
+  <div class="doors" id="doors"></div>
+  <div class="next"><p id="msg"></p><button class="action-btn" id="go"></button></div>
+  <div class="section-label">Tools &amp; resources</div>
+  <div class="samples">
+    <a href="app.html?mode=resume"><b>Resume Analyser</b>Check structure, skills, metrics, and job match.</a>
+    <a href="app.html?mode=gd&demo=gd"><b>Sample group discussion</b>Watch how to join and build on a point.</a>
+    <a href="app.html?mode=history"><b>Reports and sample report</b>See what feedback looks like.</a>
+  </div>
+</main>
+<dialog id="win"><h2>You’ve made it!</h2><p>You passed all four rounds.</p><button class="action-btn" id="again">Restart the journey</button> <button class="action-btn secondary" id="shut">Close</button></dialog>
+<script>
+if(!sessionStorage.getItem('auth_token'))location.replace('login_selection.html');
+const role=sessionStorage.getItem('user_role')||'applicant';
+document.getElementById('role-chip').textContent=role;
+if(role==='interviewer')document.getElementById('nav-admin')?.classList.remove('hidden');
+const rounds=[['Aptitude','aptitude'],['Group talk','gd'],['Technical','video'],['HR and culture','text&personality=hr']];
+const art=['<svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3 11v1h6v-1a6 6 0 0 0-3-11Z"/></svg>','<svg viewBox="0 0 24 24"><path d="M4 5h11v8H9l-5 4ZM18 9h2v9l-4-3h-5"/></svg>','<svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>','<svg viewBox="0 0 24 24"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM3 20c0-7 12-7 12 0M16 5a3 3 0 0 1 0 6M18 15c2 1 3 2 3 5"/></svg>'];
+const about=['Logic, numbers and words','Make your point in a discussion','Answer on camera','Tell your own story'];
+let done=[];
+try{done=JSON.parse(localStorage.getItem('completed_rounds'))||[]}catch(e){}
+const next=[1,2,3,4].find(i=>!done.includes(i));
+const open=i=>location.href='app.html?mode='+rounds[i-1][1];
+rounds.forEach(([name],k)=>{
+  const i=k+1,passed=done.includes(i),d=document.createElement('button');
+  d.className='door'+(passed?' done':i===next?' on':'');
+  d.disabled=!passed&&i!==next;
+  d.innerHTML=`<i>${art[k]}</i><small style="color:var(--gold);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600">Round ${i}</small><b>${name}</b><small>${about[k]}</small><span class="door-status">${passed?'Passed':i===next?'Open now':'Locked'}</span>`;
+  d.onclick=()=>open(i);
+  document.getElementById('doors').append(d);
+});
+document.getElementById('count').textContent=`${done.length} of 4 rounds complete`;
+document.getElementById('msg').textContent=next?`Next: ${rounds[next-1][0]}`:'All four rounds are complete.';
+const go=document.getElementById('go');
+go.textContent=next?'Start round':'Start again';
+go.onclick=()=>{if(next)document.querySelectorAll('.door')[next-1].click();else{localStorage.removeItem('completed_rounds');location.reload()}};
+const win=document.getElementById('win');
+document.getElementById('again').onclick=()=>{localStorage.removeItem('completed_rounds');location.reload()};
+document.getElementById('shut').onclick=()=>win.close();
+if(!next)win.showModal();
+</script>
+<script src="night.js?v=12"></script>
+</body>
+</html>

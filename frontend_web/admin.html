@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interviewer Dashboard - AI Smart Interview Coach</title>
+    <link rel="icon" href="favicon.png">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="theme.css?v=8">
+    <link rel="stylesheet" href="night.css?v=8">
+</head>
+
+<body class="shell">
+    <nav class="rail">
+        <b>Rehearse</b>
+        <a href="#overview" class="on" data-admin-tab="overview">Overview</a>
+        <a href="#candidates" data-admin-tab="candidates">Candidates</a>
+        <a href="#sessions" data-admin-tab="sessions">Sessions</a>
+        <a href="#topics" data-admin-tab="topics">GD Topics</a>
+        <a href="index.html">Practice View</a>
+        <span class="rail-spacer"></span>
+        <a href="login_selection.html" class="rail-signout">Sign out</a>
+    </nav>
+
+    <main class="admin-shell">
+        <header class="round-header">
+            <div class="round-header-left">
+                <div class="round-meta">
+                    <span class="round-pill">Interviewer / Admin</span>
+                    <span id="admin-email-meta" style="color:var(--soft);font-size:13px;"></span>
+                </div>
+                <h1 id="admin-title">Overview</h1>
+                <p id="admin-subtitle">Candidate performance, session history, system status, and GD knowledge base.</p>
+            </div>
+            <button type="button" class="action-btn secondary" id="admin-refresh-btn">Refresh</button>
+        </header>
+
+        <div class="admin-subtabs" role="tablist" aria-label="Admin sections">
+            <button type="button" class="mode-btn active" data-admin-tab="overview">Overview</button>
+            <button type="button" class="mode-btn" data-admin-tab="candidates">Candidates</button>
+            <button type="button" class="mode-btn" data-admin-tab="sessions">Sessions</button>
+            <button type="button" class="mode-btn" data-admin-tab="topics">GD Topics</button>
+        </div>
+
+        <!-- OVERVIEW TAB -->
+        <section id="tab-overview" class="admin-tab active">
+            <div class="admin-kpi-grid" id="admin-kpis"></div>
+
+            <div class="admin-grid-2">
+                <div class="admin-panel">
+                    <h3>Sessions by Mode</h3>
+                    <div class="admin-chart-wrap">
+                        <canvas id="adminModeChart"></canvas>
+                    </div>
+                </div>
+                <div class="admin-panel">
+                    <h3>System Status</h3>
+                    <div class="admin-status-list" id="admin-system-status"></div>
+                </div>
+            </div>
+
+            <div class="admin-panel">
+                <div class="admin-panel-head">
+                    <h3>Recent Candidate Sessions</h3>
+                    <button type="button" class="action-btn secondary" id="admin-see-all-sessions">View all</button>
+                </div>
+                <div id="admin-recent-sessions"></div>
+            </div>
+        </section>
+
+        <!-- CANDIDATES TAB -->
+        <section id="tab-candidates" class="admin-tab">
+            <div class="admin-panel">
+                <div class="admin-toolbar">
+                    <input type="text" id="candidate-search" placeholder="Search by email or role...">
+                </div>
+                <div class="admin-table-wrap">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Sessions</th>
+                                <th>Avg Score</th>
+                                <th>Best</th>
+                                <th>Last Active</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="candidates-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- SESSIONS TAB -->
+        <section id="tab-sessions" class="admin-tab">
+            <div class="admin-panel">
+                <div class="admin-toolbar">
+                    <input type="text" id="session-email-filter" placeholder="Filter by candidate email...">
+                    <select id="session-type-filter">
+                        <option value="">All modes</option>
+                        <option value="text">Text</option>
+                        <option value="audio">Audio</option>
+                        <option value="video">Video</option>
+                    </select>
+                    <button type="button" class="action-btn" id="session-filter-apply">Apply</button>
+                </div>
+                <div id="admin-sessions-list" class="admin-list"></div>
+            </div>
+        </section>
+
+        <!-- GD TOPICS TAB -->
+        <section id="tab-topics" class="admin-tab">
+            <div class="admin-panel">
+                <div class="admin-toolbar">
+                    <input type="text" id="topic-search" placeholder="Search topics or categories...">
+                </div>
+                <div id="admin-topics-list" class="admin-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Session Detail Modal -->
+    <dialog id="session-detail-dialog" class="app-dialog admin-detail-dialog">
+        <h2 id="sd-title">Session Review</h2>
+        <p id="sd-meta"></p>
+        <div id="sd-metrics" class="admin-detail-metrics"></div>
+        <div class="admin-detail-feedback">
+            <h4>Feedback</h4>
+            <p id="sd-feedback"></p>
+        </div>
+        <div class="app-dialog-actions" style="margin-top:20px;">
+            <button type="button" class="action-btn secondary" id="sd-close">Close</button>
+        </div>
+    </dialog>
+
+    <script src="config.js?v=1"></script>
+    <script src="night.js?v=9"></script>
+    <script src="admin.js?v=9"></script>
+</body>
+
+</html>

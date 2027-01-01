@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+.env
+.env.*
+!.env.example
+*.log
+*.db
+*.sqlite
+*.sqlite3
+stored_videos
+data_store
+venv
+.venv
+tests
+.pytest_cache
+*.md

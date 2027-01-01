@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: ai-interview-coach-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ENV
+        value: production
+      - key: AUTH_REQUIRED
+        value: "true"
+      - key: TRUST_PROXY
+        value: "true"
+      - key: WEB_CONCURRENCY
+        value: "1"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "60"
+      - key: JWT_TTL_SECONDS
+        value: "3600"
+      - key: SQLITE_DB_PATH
+        value: /app/data_store/interview_coach.db
+      - key: VIDEO_STORAGE_DIR
+        value: /app/stored_videos
+      - key: JWT_SECRET
+        generateValue: true
+      - key: INTERVIEWER_INVITE_CODE
+        generateValue: true
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: GOOGLE_API_KEY
+        sync: false
+
+  - type: web
+    name: ai-interview-coach-web
+    runtime: static
+    staticPublishPath: frontend_web
+    routes:
+      - type: rewrite
+        source: /
+        destination: /login_selection.html
