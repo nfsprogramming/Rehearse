@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Login - AI Interview Coach</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="theme.css?v=5">
+<link rel="stylesheet" href="night.css?v=5">
+</head>
+
+<body>
+    <div class="split-screen-container">
+        <!-- Left Panel: Aesthetic/Motivational -->
+        <div class="left-panel">
+            <div class="quote-box">
+                <h1>Unlock Your<br>Career Potential</h1>
+                <p>Prepare smarter, interview better, and land your dream job with AI-powered coaching.</p>
+            </div>
+        <div class="peek"><b>Sample question</b>Tell me about a time you solved a hard problem.</div>
+</div>
+
+        <!-- Right Panel: Login Form -->
+        <div class="right-panel">
+            <div class="login-card">
+                <div class="login-header">
+                    <h2>Welcome Back</h2>
+                    <p>Enter your details to access your dashboard.</p>
+                </div>
+
+                <form id="applicantLoginForm" novalidate>
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="name@example.com" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="••••••••" minlength="8" required>
+                    </div>
+
+                    <p id="authError" style="color: #ef4444; font-size: 0.85rem; margin-bottom: 0.75rem; display: none;"></p>
+
+                    <button type="submit" id="submitBtn" class="login-btn">
+                        Sign In
+                    </button>
+                </form>
+
+                <div class="social-login">
+                    
+
+                <p>
+                    <span id="togglePrompt">Don't have an account?</span>
+                    <a href="#" id="toggleMode">Sign up</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script>
+        let isRegister = false;
+        const apiBase = window.BACKEND_URL || (window.location.protocol === 'file:' || window.location.port === '5500' ? 'http://127.0.0.1:8000' : '');
+        const form = document.getElementById('applicantLoginForm');
+        const errEl = document.getElementById('authError');
+        const toggleLink = document.getElementById('toggleMode');
+        const submitBtn = document.getElementById('submitBtn');
+        const togglePrompt = document.getElementById('togglePrompt');
+
+        toggleLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            isRegister = !isRegister;
+            submitBtn.textContent = isRegister ? 'Create Account' : 'Sign In';
+            togglePrompt.textContent = isRegister ? 'Already have an account?' : "Don't have an account?";
+            toggleLink.textContent = isRegister ? 'Sign in' : 'Sign up';
+            errEl.style.display = 'none';
+        });
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            errEl.style.display = 'none';
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value;
+            if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+                errEl.textContent = 'Please enter a valid email address.';
+                errEl.style.display = 'block';
+                return;
+            }
+            if (password.length < 8) {
+                errEl.textContent = 'Password must be at least 8 characters.';
+                errEl.style.display = 'block';
+                return;
+            }
+            const endpoint = isRegister ? '/auth/register' : '/auth/login';
+            try {
+                const res = await fetch(apiBase + endpoint, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, password, role: 'applicant' })
+                });
+                const data = await res.json();
+                if (!res.ok) {
+                    errEl.textContent = data.detail || 'Authentication failed';
+                    errEl.style.display = 'block';
+                    return;
+                }
+                sessionStorage.setItem('auth_token', data.access_token);
+                sessionStorage.setItem('user_role', data.role);
+                window.location.href = 'index.html';
+            } catch (err) {
+                errEl.textContent = 'Unable to reach authentication server.';
+                errEl.style.display = 'block';
+            }
+        });
+    </script>
+<script src="night.js?v=5"></script>
+</body>
+
+</html>

@@ -1,0 +1,2816 @@
+[
+  {
+    "id": 1,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 15% of 120?",
+    "options": [
+      "28",
+      "27",
+      "18",
+      "8"
+    ],
+    "answer": "18",
+    "explanation": "15% of 120 = (15/100) × 120 = 18."
+  },
+  {
+    "id": 2,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 20% of 160?",
+    "options": [
+      "48",
+      "42",
+      "22",
+      "32"
+    ],
+    "answer": "32",
+    "explanation": "20% of 160 = (20/100) × 160 = 32."
+  },
+  {
+    "id": 3,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 10% of 120?",
+    "options": [
+      "22",
+      "2",
+      "18",
+      "12"
+    ],
+    "answer": "12",
+    "explanation": "10% of 120 = (10/100) × 120 = 12."
+  },
+  {
+    "id": 4,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 75% of 600?",
+    "options": [
+      "460",
+      "675",
+      "440",
+      "450"
+    ],
+    "answer": "450",
+    "explanation": "75% of 600 = (75/100) × 600 = 450."
+  },
+  {
+    "id": 5,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 75% of 400?",
+    "options": [
+      "300",
+      "290",
+      "450",
+      "310"
+    ],
+    "answer": "300",
+    "explanation": "75% of 400 = (75/100) × 400 = 300."
+  },
+  {
+    "id": 6,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 10% of 200?",
+    "options": [
+      "20",
+      "10",
+      "30",
+      "40"
+    ],
+    "answer": "20",
+    "explanation": "10% of 200 = (10/100) × 200 = 20."
+  },
+  {
+    "id": 7,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 20% of 240?",
+    "options": [
+      "58",
+      "72",
+      "48",
+      "38"
+    ],
+    "answer": "48",
+    "explanation": "20% of 240 = (20/100) × 240 = 48."
+  },
+  {
+    "id": 8,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 50% of 160?",
+    "options": [
+      "80",
+      "120",
+      "90",
+      "70"
+    ],
+    "answer": "80",
+    "explanation": "50% of 160 = (50/100) × 160 = 80."
+  },
+  {
+    "id": 9,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 10% of 480?",
+    "options": [
+      "38",
+      "72",
+      "58",
+      "48"
+    ],
+    "answer": "48",
+    "explanation": "10% of 480 = (10/100) × 480 = 48."
+  },
+  {
+    "id": 10,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 75% of 300?",
+    "options": [
+      "235",
+      "225",
+      "337",
+      "215"
+    ],
+    "answer": "225",
+    "explanation": "75% of 300 = (75/100) × 300 = 225."
+  },
+  {
+    "id": 12,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 25% of 160?",
+    "options": [
+      "40",
+      "30",
+      "50",
+      "60"
+    ],
+    "answer": "40",
+    "explanation": "25% of 160 = (25/100) × 160 = 40."
+  },
+  {
+    "id": 13,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 40% of 200?",
+    "options": [
+      "120",
+      "80",
+      "90",
+      "70"
+    ],
+    "answer": "80",
+    "explanation": "40% of 200 = (40/100) × 200 = 80."
+  },
+  {
+    "id": 14,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 30% of 800?",
+    "options": [
+      "250",
+      "360",
+      "230",
+      "240"
+    ],
+    "answer": "240",
+    "explanation": "30% of 800 = (30/100) × 800 = 240."
+  },
+  {
+    "id": 15,
+    "type": "quantitative",
+    "topic": "Percentages",
+    "question": "What is 75% of 240?",
+    "options": [
+      "180",
+      "170",
+      "270",
+      "190"
+    ],
+    "answer": "180",
+    "explanation": "75% of 240 = (75/100) × 240 = 180."
+  },
+  {
+    "id": 16,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹600 and sold at a profit of 30%. Find the selling price.",
+    "options": [
+      "₹780",
+      "₹830",
+      "₹420",
+      "₹630"
+    ],
+    "answer": "₹780",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 600 × 130/100 = ₹780."
+  },
+  {
+    "id": 17,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹200 and sold at a profit of 12%. Find the selling price.",
+    "options": [
+      "₹274",
+      "₹176",
+      "₹212",
+      "₹224"
+    ],
+    "answer": "₹224",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 200 × 112/100 = ₹224."
+  },
+  {
+    "id": 18,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹600 and sold at a profit of 10%. Find the selling price.",
+    "options": [
+      "₹660",
+      "₹710",
+      "₹540",
+      "₹610"
+    ],
+    "answer": "₹660",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 600 × 110/100 = ₹660."
+  },
+  {
+    "id": 19,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹500 and sold at a profit of 30%. Find the selling price.",
+    "options": [
+      "₹650",
+      "₹350",
+      "₹530",
+      "₹700"
+    ],
+    "answer": "₹650",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 500 × 130/100 = ₹650."
+  },
+  {
+    "id": 20,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹400 and sold at a profit of 15%. Find the selling price.",
+    "options": [
+      "₹340",
+      "₹510",
+      "₹460",
+      "₹415"
+    ],
+    "answer": "₹460",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 400 × 115/100 = ₹460."
+  },
+  {
+    "id": 21,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹2000 and sold at a profit of 20%. Find the selling price.",
+    "options": [
+      "₹1600",
+      "₹2400",
+      "₹2020",
+      "₹2450"
+    ],
+    "answer": "₹2400",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 2000 × 120/100 = ₹2400."
+  },
+  {
+    "id": 22,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹400 and sold at a profit of 25%. Find the selling price.",
+    "options": [
+      "₹425",
+      "₹300",
+      "₹500",
+      "₹550"
+    ],
+    "answer": "₹500",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 400 × 125/100 = ₹500."
+  },
+  {
+    "id": 23,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹250 and sold at a profit of 12%. Find the selling price.",
+    "options": [
+      "₹280",
+      "₹330",
+      "₹220",
+      "₹262"
+    ],
+    "answer": "₹280",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 250 × 112/100 = ₹280."
+  },
+  {
+    "id": 24,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹2000 and sold at a profit of 10%. Find the selling price.",
+    "options": [
+      "₹2200",
+      "₹1800",
+      "₹2010",
+      "₹2250"
+    ],
+    "answer": "₹2200",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 2000 × 110/100 = ₹2200."
+  },
+  {
+    "id": 25,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹1500 and sold at a profit of 15%. Find the selling price.",
+    "options": [
+      "₹1515",
+      "₹1775",
+      "₹1275",
+      "₹1725"
+    ],
+    "answer": "₹1725",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 1500 × 115/100 = ₹1725."
+  },
+  {
+    "id": 27,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹1000 and sold at a profit of 12%. Find the selling price.",
+    "options": [
+      "₹880",
+      "₹1012",
+      "₹1120",
+      "₹1170"
+    ],
+    "answer": "₹1120",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 1000 × 112/100 = ₹1120."
+  },
+  {
+    "id": 28,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹1500 and sold at a profit of 12%. Find the selling price.",
+    "options": [
+      "₹1730",
+      "₹1512",
+      "₹1320",
+      "₹1680"
+    ],
+    "answer": "₹1680",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 1500 × 112/100 = ₹1680."
+  },
+  {
+    "id": 29,
+    "type": "quantitative",
+    "topic": "Profit & Loss",
+    "question": "An article is bought for ₹1500 and sold at a profit of 25%. Find the selling price.",
+    "options": [
+      "₹1125",
+      "₹1925",
+      "₹1875",
+      "₹1525"
+    ],
+    "answer": "₹1875",
+    "explanation": "SP = CP × (100 + Profit%)/100 = 1500 × 125/100 = ₹1875."
+  },
+  {
+    "id": 31,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹8000 at 5% per annum for 2 years.",
+    "options": [
+      "₹850",
+      "₹800",
+      "₹900",
+      "₹400"
+    ],
+    "answer": "₹800",
+    "explanation": "SI = (P × R × T)/100 = (8000 × 5 × 2)/100 = ₹800."
+  },
+  {
+    "id": 32,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹1000 at 6% per annum for 2 years.",
+    "options": [
+      "₹180",
+      "₹220",
+      "₹60",
+      "₹120"
+    ],
+    "answer": "₹120",
+    "explanation": "SI = (P × R × T)/100 = (1000 × 6 × 2)/100 = ₹120."
+  },
+  {
+    "id": 33,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹2000 at 12% per annum for 3 years.",
+    "options": [
+      "₹720",
+      "₹840",
+      "₹360",
+      "₹820"
+    ],
+    "answer": "₹720",
+    "explanation": "SI = (P × R × T)/100 = (2000 × 12 × 3)/100 = ₹720."
+  },
+  {
+    "id": 34,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹10000 at 6% per annum for 4 years.",
+    "options": [
+      "₹2500",
+      "₹1200",
+      "₹2400",
+      "₹2460"
+    ],
+    "answer": "₹2400",
+    "explanation": "SI = (P × R × T)/100 = (10000 × 6 × 4)/100 = ₹2400."
+  },
+  {
+    "id": 35,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹4000 at 10% per annum for 4 years.",
+    "options": [
+      "₹1600",
+      "₹1700",
+      "₹800",
+      "₹1800"
+    ],
+    "answer": "₹1600",
+    "explanation": "SI = (P × R × T)/100 = (4000 × 10 × 4)/100 = ₹1600."
+  },
+  {
+    "id": 36,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹2000 at 6% per annum for 3 years.",
+    "options": [
+      "₹180",
+      "₹420",
+      "₹460",
+      "₹360"
+    ],
+    "answer": "₹360",
+    "explanation": "SI = (P × R × T)/100 = (2000 × 6 × 3)/100 = ₹360."
+  },
+  {
+    "id": 37,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹10000 at 6% per annum for 3 years.",
+    "options": [
+      "₹1900",
+      "₹900",
+      "₹1860",
+      "₹1800"
+    ],
+    "answer": "₹1800",
+    "explanation": "SI = (P × R × T)/100 = (10000 × 6 × 3)/100 = ₹1800."
+  },
+  {
+    "id": 38,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹3000 at 5% per annum for 2 years.",
+    "options": [
+      "₹400",
+      "₹350",
+      "₹300",
+      "₹150"
+    ],
+    "answer": "₹300",
+    "explanation": "SI = (P × R × T)/100 = (3000 × 5 × 2)/100 = ₹300."
+  },
+  {
+    "id": 39,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹4000 at 10% per annum for 3 years.",
+    "options": [
+      "₹1200",
+      "₹1300",
+      "₹600",
+      "₹1400"
+    ],
+    "answer": "₹1200",
+    "explanation": "SI = (P × R × T)/100 = (4000 × 10 × 3)/100 = ₹1200."
+  },
+  {
+    "id": 40,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹3000 at 10% per annum for 5 years.",
+    "options": [
+      "₹1600",
+      "₹750",
+      "₹1500",
+      "₹1800"
+    ],
+    "answer": "₹1500",
+    "explanation": "SI = (P × R × T)/100 = (3000 × 10 × 5)/100 = ₹1500."
+  },
+  {
+    "id": 41,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹6000 at 8% per annum for 5 years.",
+    "options": [
+      "₹1200",
+      "₹2400",
+      "₹2500",
+      "₹2480"
+    ],
+    "answer": "₹2400",
+    "explanation": "SI = (P × R × T)/100 = (6000 × 8 × 5)/100 = ₹2400."
+  },
+  {
+    "id": 42,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹2000 at 5% per annum for 5 years.",
+    "options": [
+      "₹600",
+      "₹550",
+      "₹500",
+      "₹250"
+    ],
+    "answer": "₹500",
+    "explanation": "SI = (P × R × T)/100 = (2000 × 5 × 5)/100 = ₹500."
+  },
+  {
+    "id": 43,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹3000 at 6% per annum for 5 years.",
+    "options": [
+      "₹450",
+      "₹900",
+      "₹960",
+      "₹1000"
+    ],
+    "answer": "₹900",
+    "explanation": "SI = (P × R × T)/100 = (3000 × 6 × 5)/100 = ₹900."
+  },
+  {
+    "id": 45,
+    "type": "quantitative",
+    "topic": "Simple Interest",
+    "question": "Find the simple interest on ₹1000 at 12% per annum for 2 years.",
+    "options": [
+      "₹340",
+      "₹120",
+      "₹360",
+      "₹240"
+    ],
+    "answer": "₹240",
+    "explanation": "SI = (P × R × T)/100 = (1000 × 12 × 2)/100 = ₹240."
+  },
+  {
+    "id": 46,
+    "type": "quantitative",
+    "topic": "Time & Work",
+    "question": "A can complete a piece of work in 15 days and B can complete it in 10 days. In how many days can they complete it working together?",
+    "options": [
+      "8 days",
+      "6 days",
+      "5 days",
+      "7 days"
+    ],
+    "answer": "6 days",
+    "explanation": "Combined 1 day work = 1/15 + 1/10 = 25/150. Total time = 6 days."
+  },
+  {
+    "id": 47,
+    "type": "quantitative",
+    "topic": "Time & Work",
+    "question": "A can complete a piece of work in 15 days and B can complete it in 60 days. In how many days can they complete it working together?",
+    "options": [
+      "13 days",
+      "14 days",
+      "12 days",
+      "45 days"
+    ],
+    "answer": "12 days",
+    "explanation": "Combined 1 day work = 1/15 + 1/60 = 75/900. Total time = 12 days."
+  },
+  {
+    "id": 48,
+    "type": "quantitative",
+    "topic": "Time & Work",
+    "question": "A can complete a piece of work in 6 days and B can complete it in 30 days. In how many days can they complete it working together?",
+    "options": [
+      "24 days",
+      "6 days",
+      "7 days",
+      "5 days"
+    ],
+    "answer": "5 days",
+    "explanation": "Combined 1 day work = 1/6 + 1/30 = 36/180. Total time = 5 days."
+  },
+  {
+    "id": 49,
+    "type": "quantitative",
+    "topic": "Time & Work",
+    "question": "A can complete a piece of work in 20 days and B can complete it in 30 days. In how many days can they complete it working together?",
+    "options": [
+      "10 days",
+      "14 days",
+      "12 days",
+      "13 days"
+    ],
+    "answer": "12 days",
+    "explanation": "Combined 1 day work = 1/20 + 1/30 = 50/600. Total time = 12 days."
+  },
+  {
+    "id": 52,
+    "type": "quantitative",
+    "topic": "Time & Work",
+    "question": "A can complete a piece of work in 30 days and B can complete it in 60 days. In how many days can they complete it working together?",
+    "options": [
+      "30 days",
+      "21 days",
+      "20 days",
+      "22 days"
+    ],
+    "answer": "20 days",
+    "explanation": "Combined 1 day work = 1/30 + 1/60 = 90/1800. Total time = 20 days."
+  },
+  {
+    "id": 54,
+    "type": "quantitative",
+    "topic": "Time & Work",
+    "question": "A can complete a piece of work in 15 days and B can complete it in 30 days. In how many days can they complete it working together?",
+    "options": [
+      "11 days",
+      "12 days",
+      "15 days",
+      "10 days"
+    ],
+    "answer": "10 days",
+    "explanation": "Combined 1 day work = 1/15 + 1/30 = 45/450. Total time = 10 days."
+  },
+  {
+    "id": 55,
+    "type": "quantitative",
+    "topic": "Time & Work",
+    "question": "A can complete a piece of work in 10 days and B can complete it in 15 days. In how many days can they complete it working together?",
+    "options": [
+      "8 days",
+      "7 days",
+      "5 days",
+      "6 days"
+    ],
+    "answer": "6 days",
+    "explanation": "Combined 1 day work = 1/10 + 1/15 = 25/150. Total time = 6 days."
+  },
+  {
+    "id": 57,
+    "type": "quantitative",
+    "topic": "Time & Work",
+    "question": "A can complete a piece of work in 12 days and B can complete it in 60 days. In how many days can they complete it working together?",
+    "options": [
+      "12 days",
+      "11 days",
+      "48 days",
+      "10 days"
+    ],
+    "answer": "10 days",
+    "explanation": "Combined 1 day work = 1/12 + 1/60 = 72/720. Total time = 10 days."
+  },
+  {
+    "id": 59,
+    "type": "quantitative",
+    "topic": "Time & Work",
+    "question": "A can complete a piece of work in 30 days and B can complete it in 15 days. In how many days can they complete it working together?",
+    "options": [
+      "10 days",
+      "15 days",
+      "12 days",
+      "11 days"
+    ],
+    "answer": "10 days",
+    "explanation": "Combined 1 day work = 1/30 + 1/15 = 45/450. Total time = 10 days."
+  },
+  {
+    "id": 61,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 80 km/hr for 6 hours. What is the total distance covered?",
+    "options": [
+      "500 km",
+      "465 km",
+      "86 km",
+      "480 km"
+    ],
+    "answer": "480 km",
+    "explanation": "Distance = Speed × Time = 80 × 6 = 480 km."
+  },
+  {
+    "id": 62,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 50 km/hr for 6 hours. What is the total distance covered?",
+    "options": [
+      "285 km",
+      "56 km",
+      "320 km",
+      "300 km"
+    ],
+    "answer": "300 km",
+    "explanation": "Distance = Speed × Time = 50 × 6 = 300 km."
+  },
+  {
+    "id": 63,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 80 km/hr for 3 hours. What is the total distance covered?",
+    "options": [
+      "83 km",
+      "225 km",
+      "260 km",
+      "240 km"
+    ],
+    "answer": "240 km",
+    "explanation": "Distance = Speed × Time = 80 × 3 = 240 km."
+  },
+  {
+    "id": 64,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 40 km/hr for 4 hours. What is the total distance covered?",
+    "options": [
+      "44 km",
+      "160 km",
+      "145 km",
+      "180 km"
+    ],
+    "answer": "160 km",
+    "explanation": "Distance = Speed × Time = 40 × 4 = 160 km."
+  },
+  {
+    "id": 65,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 45 km/hr for 4 hours. What is the total distance covered?",
+    "options": [
+      "200 km",
+      "180 km",
+      "165 km",
+      "49 km"
+    ],
+    "answer": "180 km",
+    "explanation": "Distance = Speed × Time = 45 × 4 = 180 km."
+  },
+  {
+    "id": 66,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 60 km/hr for 3 hours. What is the total distance covered?",
+    "options": [
+      "165 km",
+      "180 km",
+      "63 km",
+      "200 km"
+    ],
+    "answer": "180 km",
+    "explanation": "Distance = Speed × Time = 60 × 3 = 180 km."
+  },
+  {
+    "id": 67,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 50 km/hr for 4 hours. What is the total distance covered?",
+    "options": [
+      "220 km",
+      "200 km",
+      "185 km",
+      "54 km"
+    ],
+    "answer": "200 km",
+    "explanation": "Distance = Speed × Time = 50 × 4 = 200 km."
+  },
+  {
+    "id": 68,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 72 km/hr for 3 hours. What is the total distance covered?",
+    "options": [
+      "201 km",
+      "75 km",
+      "236 km",
+      "216 km"
+    ],
+    "answer": "216 km",
+    "explanation": "Distance = Speed × Time = 72 × 3 = 216 km."
+  },
+  {
+    "id": 69,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 90 km/hr for 3 hours. What is the total distance covered?",
+    "options": [
+      "270 km",
+      "255 km",
+      "93 km",
+      "290 km"
+    ],
+    "answer": "270 km",
+    "explanation": "Distance = Speed × Time = 90 × 3 = 270 km."
+  },
+  {
+    "id": 71,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 80 km/hr for 4 hours. What is the total distance covered?",
+    "options": [
+      "84 km",
+      "340 km",
+      "320 km",
+      "305 km"
+    ],
+    "answer": "320 km",
+    "explanation": "Distance = Speed × Time = 80 × 4 = 320 km."
+  },
+  {
+    "id": 72,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 75 km/hr for 6 hours. What is the total distance covered?",
+    "options": [
+      "450 km",
+      "470 km",
+      "435 km",
+      "81 km"
+    ],
+    "answer": "450 km",
+    "explanation": "Distance = Speed × Time = 75 × 6 = 450 km."
+  },
+  {
+    "id": 73,
+    "type": "quantitative",
+    "topic": "Time, Speed & Distance",
+    "question": "A car travels at a uniform speed of 40 km/hr for 2 hours. What is the total distance covered?",
+    "options": [
+      "42 km",
+      "100 km",
+      "80 km",
+      "65 km"
+    ],
+    "answer": "80 km",
+    "explanation": "Distance = Speed × Time = 40 × 2 = 80 km."
+  },
+  {
+    "id": 76,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹175 between A and B in the ratio 4:3. What is A's share?",
+    "options": [
+      "₹75",
+      "₹165",
+      "₹110",
+      "₹100"
+    ],
+    "answer": "₹100",
+    "explanation": "A's share = (4/(4+3)) × 175 = (4/7) × 175 = ₹100."
+  },
+  {
+    "id": 77,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹110 between A and B in the ratio 4:7. What is A's share?",
+    "options": [
+      "₹40",
+      "₹70",
+      "₹100",
+      "₹50"
+    ],
+    "answer": "₹40",
+    "explanation": "A's share = (4/(4+7)) × 110 = (4/11) × 110 = ₹40."
+  },
+  {
+    "id": 78,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹210 between A and B in the ratio 2:5. What is A's share?",
+    "options": [
+      "₹60",
+      "₹150",
+      "₹200",
+      "₹70"
+    ],
+    "answer": "₹60",
+    "explanation": "A's share = (2/(2+5)) × 210 = (2/7) × 210 = ₹60."
+  },
+  {
+    "id": 79,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹220 between A and B in the ratio 4:7. What is A's share?",
+    "options": [
+      "₹90",
+      "₹210",
+      "₹80",
+      "₹140"
+    ],
+    "answer": "₹80",
+    "explanation": "A's share = (4/(4+7)) × 220 = (4/11) × 220 = ₹80."
+  },
+  {
+    "id": 80,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹270 between A and B in the ratio 5:4. What is A's share?",
+    "options": [
+      "₹260",
+      "₹150",
+      "₹120",
+      "₹160"
+    ],
+    "answer": "₹150",
+    "explanation": "A's share = (5/(5+4)) × 270 = (5/9) × 270 = ₹150."
+  },
+  {
+    "id": 81,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹135 between A and B in the ratio 4:5. What is A's share?",
+    "options": [
+      "₹60",
+      "₹75",
+      "₹70",
+      "₹125"
+    ],
+    "answer": "₹60",
+    "explanation": "A's share = (4/(4+5)) × 135 = (4/9) × 135 = ₹60."
+  },
+  {
+    "id": 82,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹300 between A and B in the ratio 5:7. What is A's share?",
+    "options": [
+      "₹125",
+      "₹290",
+      "₹135",
+      "₹175"
+    ],
+    "answer": "₹125",
+    "explanation": "A's share = (5/(5+7)) × 300 = (5/12) × 300 = ₹125."
+  },
+  {
+    "id": 83,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹240 between A and B in the ratio 3:5. What is A's share?",
+    "options": [
+      "₹150",
+      "₹230",
+      "₹90",
+      "₹100"
+    ],
+    "answer": "₹90",
+    "explanation": "A's share = (3/(3+5)) × 240 = (3/8) × 240 = ₹90."
+  },
+  {
+    "id": 84,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹70 between A and B in the ratio 4:3. What is A's share?",
+    "options": [
+      "₹50",
+      "₹40",
+      "₹60",
+      "₹30"
+    ],
+    "answer": "₹40",
+    "explanation": "A's share = (4/(4+3)) × 70 = (4/7) × 70 = ₹40."
+  },
+  {
+    "id": 85,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹360 between A and B in the ratio 5:7. What is A's share?",
+    "options": [
+      "₹150",
+      "₹350",
+      "₹160",
+      "₹210"
+    ],
+    "answer": "₹150",
+    "explanation": "A's share = (5/(5+7)) × 360 = (5/12) × 360 = ₹150."
+  },
+  {
+    "id": 86,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹180 between A and B in the ratio 5:7. What is A's share?",
+    "options": [
+      "₹170",
+      "₹75",
+      "₹85",
+      "₹105"
+    ],
+    "answer": "₹75",
+    "explanation": "A's share = (5/(5+7)) × 180 = (5/12) × 180 = ₹75."
+  },
+  {
+    "id": 87,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹135 between A and B in the ratio 2:7. What is A's share?",
+    "options": [
+      "₹30",
+      "₹125",
+      "₹40",
+      "₹105"
+    ],
+    "answer": "₹30",
+    "explanation": "A's share = (2/(2+7)) × 135 = (2/9) × 135 = ₹30."
+  },
+  {
+    "id": 88,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹150 between A and B in the ratio 2:8. What is A's share?",
+    "options": [
+      "₹40",
+      "₹140",
+      "₹120",
+      "₹30"
+    ],
+    "answer": "₹30",
+    "explanation": "A's share = (2/(2+8)) × 150 = (2/10) × 150 = ₹30."
+  },
+  {
+    "id": 89,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹390 between A and B in the ratio 5:8. What is A's share?",
+    "options": [
+      "₹150",
+      "₹380",
+      "₹240",
+      "₹160"
+    ],
+    "answer": "₹150",
+    "explanation": "A's share = (5/(5+8)) × 390 = (5/13) × 390 = ₹150."
+  },
+  {
+    "id": 90,
+    "type": "quantitative",
+    "topic": "Ratio & Proportion",
+    "question": "Divide ₹225 between A and B in the ratio 5:4. What is A's share?",
+    "options": [
+      "₹135",
+      "₹125",
+      "₹100",
+      "₹215"
+    ],
+    "answer": "₹125",
+    "explanation": "A's share = (5/(5+4)) × 225 = (5/9) × 225 = ₹125."
+  },
+  {
+    "id": 91,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 27, 33, 39, 45, 51, 57.",
+    "options": [
+      "44",
+      "42",
+      "40",
+      "57"
+    ],
+    "answer": "42",
+    "explanation": "Sum = 252, Count = 6. Average = 252/6 = 42."
+  },
+  {
+    "id": 92,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 38, 40, 42, 44, 46.",
+    "options": [
+      "46",
+      "44",
+      "42",
+      "40"
+    ],
+    "answer": "42",
+    "explanation": "Sum = 210, Count = 5. Average = 210/5 = 42."
+  },
+  {
+    "id": 93,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 30, 36, 42, 48, 54.",
+    "options": [
+      "44",
+      "40",
+      "54",
+      "42"
+    ],
+    "answer": "42",
+    "explanation": "Sum = 210, Count = 5. Average = 210/5 = 42."
+  },
+  {
+    "id": 94,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 34, 40, 46, 52.",
+    "options": [
+      "52",
+      "43",
+      "41",
+      "45"
+    ],
+    "answer": "43",
+    "explanation": "Sum = 172, Count = 4. Average = 172/4 = 43."
+  },
+  {
+    "id": 95,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 36, 40, 44, 48.",
+    "options": [
+      "42",
+      "44",
+      "48",
+      "40"
+    ],
+    "answer": "42",
+    "explanation": "Sum = 168, Count = 4. Average = 168/4 = 42."
+  },
+  {
+    "id": 96,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 13, 15, 17, 19, 21.",
+    "options": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "answer": "17",
+    "explanation": "Sum = 85, Count = 5. Average = 85/5 = 17."
+  },
+  {
+    "id": 97,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 34, 38, 42, 46, 50, 54.",
+    "options": [
+      "54",
+      "42",
+      "46",
+      "44"
+    ],
+    "answer": "44",
+    "explanation": "Sum = 264, Count = 6. Average = 264/6 = 44."
+  },
+  {
+    "id": 98,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 36, 42, 48, 54, 60.",
+    "options": [
+      "46",
+      "48",
+      "60",
+      "50"
+    ],
+    "answer": "48",
+    "explanation": "Sum = 240, Count = 5. Average = 240/5 = 48."
+  },
+  {
+    "id": 99,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 37, 41, 45, 49, 53.",
+    "options": [
+      "53",
+      "43",
+      "47",
+      "45"
+    ],
+    "answer": "45",
+    "explanation": "Sum = 225, Count = 5. Average = 225/5 = 45."
+  },
+  {
+    "id": 100,
+    "type": "quantitative",
+    "topic": "Averages",
+    "question": "Find the average of the numbers: 35, 41, 47, 53, 59, 65.",
+    "options": [
+      "48",
+      "50",
+      "65",
+      "52"
+    ],
+    "answer": "50",
+    "explanation": "Sum = 300, Count = 6. Average = 300/6 = 50."
+  },
+  {
+    "id": 101,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 11, 22, 33, 44, 55, ?",
+    "options": [
+      "65",
+      "68",
+      "77",
+      "66"
+    ],
+    "answer": "66",
+    "explanation": "The pattern increases by +11 at each step. 55 + 11 = 66."
+  },
+  {
+    "id": 102,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 3, 12, 21, 30, 39, ?",
+    "options": [
+      "47",
+      "48",
+      "50",
+      "57"
+    ],
+    "answer": "48",
+    "explanation": "The pattern increases by +9 at each step. 39 + 9 = 48."
+  },
+  {
+    "id": 103,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 2, 9, 16, 23, 30, ?",
+    "options": [
+      "36",
+      "37",
+      "44",
+      "39"
+    ],
+    "answer": "37",
+    "explanation": "The pattern increases by +7 at each step. 30 + 7 = 37."
+  },
+  {
+    "id": 104,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 9, 17, 25, 33, 41, ?",
+    "options": [
+      "49",
+      "51",
+      "57",
+      "48"
+    ],
+    "answer": "49",
+    "explanation": "The pattern increases by +8 at each step. 41 + 8 = 49."
+  },
+  {
+    "id": 105,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 14, 23, 32, 41, 50, ?",
+    "options": [
+      "61",
+      "68",
+      "59",
+      "58"
+    ],
+    "answer": "59",
+    "explanation": "The pattern increases by +9 at each step. 50 + 9 = 59."
+  },
+  {
+    "id": 106,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 2, 13, 24, 35, 46, ?",
+    "options": [
+      "56",
+      "59",
+      "68",
+      "57"
+    ],
+    "answer": "57",
+    "explanation": "The pattern increases by +11 at each step. 46 + 11 = 57."
+  },
+  {
+    "id": 107,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 12, 16, 20, 24, 28, ?",
+    "options": [
+      "36",
+      "31",
+      "34",
+      "32"
+    ],
+    "answer": "32",
+    "explanation": "The pattern increases by +4 at each step. 28 + 4 = 32."
+  },
+  {
+    "id": 108,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 5, 8, 11, 14, 17, ?",
+    "options": [
+      "22",
+      "19",
+      "20",
+      "23"
+    ],
+    "answer": "20",
+    "explanation": "The pattern increases by +3 at each step. 17 + 3 = 20."
+  },
+  {
+    "id": 109,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 9, 13, 17, 21, 25, ?",
+    "options": [
+      "29",
+      "28",
+      "31",
+      "33"
+    ],
+    "answer": "29",
+    "explanation": "The pattern increases by +4 at each step. 25 + 4 = 29."
+  },
+  {
+    "id": 110,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 14, 22, 30, 38, 46, ?",
+    "options": [
+      "56",
+      "54",
+      "53",
+      "62"
+    ],
+    "answer": "54",
+    "explanation": "The pattern increases by +8 at each step. 46 + 8 = 54."
+  },
+  {
+    "id": 111,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 14, 19, 24, 29, 34, ?",
+    "options": [
+      "44",
+      "41",
+      "39",
+      "38"
+    ],
+    "answer": "39",
+    "explanation": "The pattern increases by +5 at each step. 34 + 5 = 39."
+  },
+  {
+    "id": 112,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 6, 18, 30, 42, 54, ?",
+    "options": [
+      "65",
+      "66",
+      "78",
+      "68"
+    ],
+    "answer": "66",
+    "explanation": "The pattern increases by +12 at each step. 54 + 12 = 66."
+  },
+  {
+    "id": 113,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 3, 15, 27, 39, 51, ?",
+    "options": [
+      "62",
+      "65",
+      "63",
+      "75"
+    ],
+    "answer": "63",
+    "explanation": "The pattern increases by +12 at each step. 51 + 12 = 63."
+  },
+  {
+    "id": 114,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 15, 27, 39, 51, 63, ?",
+    "options": [
+      "87",
+      "77",
+      "74",
+      "75"
+    ],
+    "answer": "75",
+    "explanation": "The pattern increases by +12 at each step. 63 + 12 = 75."
+  },
+  {
+    "id": 115,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 7, 18, 29, 40, 51, ?",
+    "options": [
+      "62",
+      "73",
+      "61",
+      "64"
+    ],
+    "answer": "62",
+    "explanation": "The pattern increases by +11 at each step. 51 + 11 = 62."
+  },
+  {
+    "id": 116,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 3, 14, 25, 36, 47, ?",
+    "options": [
+      "60",
+      "69",
+      "58",
+      "57"
+    ],
+    "answer": "58",
+    "explanation": "The pattern increases by +11 at each step. 47 + 11 = 58."
+  },
+  {
+    "id": 117,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 15, 25, 35, 45, 55, ?",
+    "options": [
+      "67",
+      "64",
+      "75",
+      "65"
+    ],
+    "answer": "65",
+    "explanation": "The pattern increases by +10 at each step. 55 + 10 = 65."
+  },
+  {
+    "id": 118,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 12, 22, 32, 42, 52, ?",
+    "options": [
+      "61",
+      "62",
+      "64",
+      "72"
+    ],
+    "answer": "62",
+    "explanation": "The pattern increases by +10 at each step. 52 + 10 = 62."
+  },
+  {
+    "id": 119,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 13, 24, 35, 46, 57, ?",
+    "options": [
+      "68",
+      "79",
+      "70",
+      "67"
+    ],
+    "answer": "68",
+    "explanation": "The pattern increases by +11 at each step. 57 + 11 = 68."
+  },
+  {
+    "id": 120,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Find the next number in the series: 9, 18, 27, 36, 45, ?",
+    "options": [
+      "56",
+      "54",
+      "63",
+      "53"
+    ],
+    "answer": "54",
+    "explanation": "The pattern increases by +9 at each step. 45 + 9 = 54."
+  },
+  {
+    "id": 121,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Complete the geometric series: 2, 6, 18, 54, ?",
+    "options": [
+      "159",
+      "216",
+      "162",
+      "64"
+    ],
+    "answer": "162",
+    "explanation": "Each term is multiplied by 3. 54 × 3 = 162."
+  },
+  {
+    "id": 122,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Complete the geometric series: 5, 15, 45, 135, ?",
+    "options": [
+      "145",
+      "402",
+      "540",
+      "405"
+    ],
+    "answer": "405",
+    "explanation": "Each term is multiplied by 3. 135 × 3 = 405."
+  },
+  {
+    "id": 123,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Complete the geometric series: 3, 9, 27, 81, ?",
+    "options": [
+      "243",
+      "240",
+      "91",
+      "324"
+    ],
+    "answer": "243",
+    "explanation": "Each term is multiplied by 3. 81 × 3 = 243."
+  },
+  {
+    "id": 124,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Complete the geometric series: 4, 12, 36, 108, ?",
+    "options": [
+      "432",
+      "324",
+      "118",
+      "321"
+    ],
+    "answer": "324",
+    "explanation": "Each term is multiplied by 3. 108 × 3 = 324."
+  },
+  {
+    "id": 125,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Complete the geometric series: 3, 6, 12, 24, ?",
+    "options": [
+      "48",
+      "34",
+      "46",
+      "72"
+    ],
+    "answer": "48",
+    "explanation": "Each term is multiplied by 2. 24 × 2 = 48."
+  },
+  {
+    "id": 126,
+    "type": "logical",
+    "topic": "Number Series",
+    "question": "Complete the geometric series: 5, 10, 20, 40, ?",
+    "options": [
+      "80",
+      "120",
+      "78",
+      "50"
+    ],
+    "answer": "80",
+    "explanation": "Each term is multiplied by 2. 40 × 2 = 80."
+  },
+  {
+    "id": 136,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'APPLE' is written as 'DSSOH'. How is 'PLANT' written in that code?",
+    "options": [
+      "TPERX",
+      "RNCPV",
+      "SODQW",
+      "WQDOS"
+    ],
+    "answer": "SODQW",
+    "explanation": "Each letter is shifted forward by 3 positions in the alphabet. Applying +3 to 'PLANT' gives 'SODQW'."
+  },
+  {
+    "id": 137,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'TIGER' is written as 'WLJHU'. How is 'SMART' written in that code?",
+    "options": [
+      "VPDUW",
+      "UOCTV",
+      "WQEVX",
+      "WUDPV"
+    ],
+    "answer": "VPDUW",
+    "explanation": "Each letter is shifted forward by 3 positions in the alphabet. Applying +3 to 'SMART' gives 'VPDUW'."
+  },
+  {
+    "id": 138,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'WATER' is written as 'YCVGT'. How is 'STONE' written in that code?",
+    "options": [
+      "GPQVU",
+      "TUPOF",
+      "VWRQH",
+      "UVQPG"
+    ],
+    "answer": "UVQPG",
+    "explanation": "Each letter is shifted forward by 2 positions in the alphabet. Applying +2 to 'STONE' gives 'UVQPG'."
+  },
+  {
+    "id": 139,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'HOUSE' is written as 'IPVTF'. How is 'WATER' written in that code?",
+    "options": [
+      "WATER",
+      "XBUFS",
+      "YCVGT",
+      "SFUBX"
+    ],
+    "answer": "XBUFS",
+    "explanation": "Each letter is shifted forward by 1 positions in the alphabet. Applying +1 to 'WATER' gives 'XBUFS'."
+  },
+  {
+    "id": 140,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'TRAIN' is written as 'WUDLQ'. How is 'TIGER' written in that code?",
+    "options": [
+      "VKIGT",
+      "UHJLW",
+      "WLJHU",
+      "XMKIV"
+    ],
+    "answer": "WLJHU",
+    "explanation": "Each letter is shifted forward by 3 positions in the alphabet. Applying +3 to 'TIGER' gives 'WLJHU'."
+  },
+  {
+    "id": 141,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'PLANT' is written as 'QMBOU'. How is 'BRAIN' written in that code?",
+    "options": [
+      "OJBSC",
+      "DTCKP",
+      "BRAIN",
+      "CSBJO"
+    ],
+    "answer": "CSBJO",
+    "explanation": "Each letter is shifted forward by 1 positions in the alphabet. Applying +1 to 'BRAIN' gives 'CSBJO'."
+  },
+  {
+    "id": 142,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'STONE' is written as 'VWRQH'. How is 'BRAIN' written in that code?",
+    "options": [
+      "EUDLQ",
+      "DTCKP",
+      "FVEMR",
+      "QLDUE"
+    ],
+    "answer": "EUDLQ",
+    "explanation": "Each letter is shifted forward by 3 positions in the alphabet. Applying +3 to 'BRAIN' gives 'EUDLQ'."
+  },
+  {
+    "id": 143,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'CLOUD' is written as 'ENQWF'. How is 'OCEAN' written in that code?",
+    "options": [
+      "PDFBO",
+      "QEGCP",
+      "RFHDQ",
+      "PCGEQ"
+    ],
+    "answer": "QEGCP",
+    "explanation": "Each letter is shifted forward by 2 positions in the alphabet. Applying +2 to 'OCEAN' gives 'QEGCP'."
+  },
+  {
+    "id": 144,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'BRAIN' is written as 'EUDLQ'. How is 'HOUSE' written in that code?",
+    "options": [
+      "HVXRK",
+      "KRXVH",
+      "JQWUG",
+      "LSYWI"
+    ],
+    "answer": "KRXVH",
+    "explanation": "Each letter is shifted forward by 3 positions in the alphabet. Applying +3 to 'HOUSE' gives 'KRXVH'."
+  },
+  {
+    "id": 145,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'LIGHT' is written as 'NKIJV'. How is 'WATER' written in that code?",
+    "options": [
+      "TGVCY",
+      "XBUFS",
+      "YCVGT",
+      "ZDWHU"
+    ],
+    "answer": "YCVGT",
+    "explanation": "Each letter is shifted forward by 2 positions in the alphabet. Applying +2 to 'WATER' gives 'YCVGT'."
+  },
+  {
+    "id": 146,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'SMART' is written as 'VPDUW'. How is 'WATER' written in that code?",
+    "options": [
+      "YCVGT",
+      "UHWDZ",
+      "ZDWHU",
+      "AEXIV"
+    ],
+    "answer": "ZDWHU",
+    "explanation": "Each letter is shifted forward by 3 positions in the alphabet. Applying +3 to 'WATER' gives 'ZDWHU'."
+  },
+  {
+    "id": 147,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'POWER' is written as 'RQYGT'. How is 'FLAME' written in that code?",
+    "options": [
+      "IODPH",
+      "GOCNH",
+      "HNCOG",
+      "GMBNF"
+    ],
+    "answer": "HNCOG",
+    "explanation": "Each letter is shifted forward by 2 positions in the alphabet. Applying +2 to 'FLAME' gives 'HNCOG'."
+  },
+  {
+    "id": 148,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'WORLD' is written as 'YQTNF'. How is 'LIGHT' written in that code?",
+    "options": [
+      "OLJKW",
+      "MJHIU",
+      "NKIJV",
+      "VJIKN"
+    ],
+    "answer": "NKIJV",
+    "explanation": "Each letter is shifted forward by 2 positions in the alphabet. Applying +2 to 'LIGHT' gives 'NKIJV'."
+  },
+  {
+    "id": 149,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'MUSIC' is written as 'OWUKE'. How is 'OCEAN' written in that code?",
+    "options": [
+      "PDFBO",
+      "QEGCP",
+      "PCGEQ",
+      "RFHDQ"
+    ],
+    "answer": "QEGCP",
+    "explanation": "Each letter is shifted forward by 2 positions in the alphabet. Applying +2 to 'OCEAN' gives 'QEGCP'."
+  },
+  {
+    "id": 150,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'PEACE' is written as 'SHDFH'. How is 'CLOUD' written in that code?",
+    "options": [
+      "ENQWF",
+      "FORXG",
+      "GXROF",
+      "GPSYH"
+    ],
+    "answer": "FORXG",
+    "explanation": "Each letter is shifted forward by 3 positions in the alphabet. Applying +3 to 'CLOUD' gives 'FORXG'."
+  },
+  {
+    "id": 151,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'DREAM' is written as 'ESFBN'. How is 'TIGER' written in that code?",
+    "options": [
+      "UJHFS",
+      "TIGER",
+      "SFHJU",
+      "VKIGT"
+    ],
+    "answer": "UJHFS",
+    "explanation": "Each letter is shifted forward by 1 positions in the alphabet. Applying +1 to 'TIGER' gives 'UJHFS'."
+  },
+  {
+    "id": 152,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'FLAME' is written as 'HNCOG'. How is 'HOUSE' written in that code?",
+    "options": [
+      "JQWUG",
+      "KRXVH",
+      "IPVTF",
+      "GUWQJ"
+    ],
+    "answer": "JQWUG",
+    "explanation": "Each letter is shifted forward by 2 positions in the alphabet. Applying +2 to 'HOUSE' gives 'JQWUG'."
+  },
+  {
+    "id": 153,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'RIVER' is written as 'ULYHU'. How is 'WORLD' written in that code?",
+    "options": [
+      "ZRUOG",
+      "ASVPH",
+      "GOURZ",
+      "YQTNF"
+    ],
+    "answer": "ZRUOG",
+    "explanation": "Each letter is shifted forward by 3 positions in the alphabet. Applying +3 to 'WORLD' gives 'ZRUOG'."
+  },
+  {
+    "id": 154,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'EARTH' is written as 'GCTVJ'. How is 'WATER' written in that code?",
+    "options": [
+      "TGVCY",
+      "XBUFS",
+      "ZDWHU",
+      "YCVGT"
+    ],
+    "answer": "YCVGT",
+    "explanation": "Each letter is shifted forward by 2 positions in the alphabet. Applying +2 to 'WATER' gives 'YCVGT'."
+  },
+  {
+    "id": 155,
+    "type": "logical",
+    "topic": "Coding & Decoding",
+    "question": "In a certain code language, 'OCEAN' is written as 'RFHDQ'. How is 'BRAIN' written in that code?",
+    "options": [
+      "FVEMR",
+      "DTCKP",
+      "QLDUE",
+      "EUDLQ"
+    ],
+    "answer": "EUDLQ",
+    "explanation": "Each letter is shifted forward by 3 positions in the alphabet. Applying +3 to 'BRAIN' gives 'EUDLQ'."
+  },
+  {
+    "id": 156,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 10 km towards North, turns right and walks 6 km. Which direction is he facing now?",
+    "options": [
+      "East",
+      "South",
+      "West",
+      "North"
+    ],
+    "answer": "East",
+    "explanation": "Turning right from North leads directly towards East."
+  },
+  {
+    "id": 157,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 8 km towards South, turns right and walks 15 km. Which direction is he facing now?",
+    "options": [
+      "North",
+      "South",
+      "West",
+      "East"
+    ],
+    "answer": "West",
+    "explanation": "Turning right from South leads directly towards West."
+  },
+  {
+    "id": 158,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 12 km towards South, turns right and walks 12 km. Which direction is he facing now?",
+    "options": [
+      "South",
+      "West",
+      "East",
+      "North"
+    ],
+    "answer": "West",
+    "explanation": "Turning right from South leads directly towards West."
+  },
+  {
+    "id": 159,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 10 km towards East, turns right and walks 15 km. Which direction is he facing now?",
+    "options": [
+      "South",
+      "West",
+      "East",
+      "North"
+    ],
+    "answer": "South",
+    "explanation": "Turning right from East leads directly towards South."
+  },
+  {
+    "id": 160,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 12 km towards North, turns right and walks 6 km. Which direction is he facing now?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "answer": "East",
+    "explanation": "Turning right from North leads directly towards East."
+  },
+  {
+    "id": 163,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 8 km towards South, turns right and walks 12 km. Which direction is he facing now?",
+    "options": [
+      "West",
+      "South",
+      "North",
+      "East"
+    ],
+    "answer": "West",
+    "explanation": "Turning right from South leads directly towards West."
+  },
+  {
+    "id": 164,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 5 km towards North, turns right and walks 9 km. Which direction is he facing now?",
+    "options": [
+      "South",
+      "East",
+      "West",
+      "North"
+    ],
+    "answer": "East",
+    "explanation": "Turning right from North leads directly towards East."
+  },
+  {
+    "id": 165,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 5 km towards West, turns right and walks 9 km. Which direction is he facing now?",
+    "options": [
+      "East",
+      "South",
+      "West",
+      "North"
+    ],
+    "answer": "North",
+    "explanation": "Turning right from West leads directly towards North."
+  },
+  {
+    "id": 166,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 12 km towards East, turns right and walks 12 km. Which direction is he facing now?",
+    "options": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "answer": "South",
+    "explanation": "Turning right from East leads directly towards South."
+  },
+  {
+    "id": 167,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 8 km towards West, turns right and walks 15 km. Which direction is he facing now?",
+    "options": [
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "answer": "North",
+    "explanation": "Turning right from West leads directly towards North."
+  },
+  {
+    "id": 168,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 5 km towards East, turns right and walks 12 km. Which direction is he facing now?",
+    "options": [
+      "South",
+      "West",
+      "East",
+      "North"
+    ],
+    "answer": "South",
+    "explanation": "Turning right from East leads directly towards South."
+  },
+  {
+    "id": 169,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 10 km towards North, turns right and walks 12 km. Which direction is he facing now?",
+    "options": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "answer": "East",
+    "explanation": "Turning right from North leads directly towards East."
+  },
+  {
+    "id": 170,
+    "type": "logical",
+    "topic": "Direction Sense",
+    "question": "Ravi walks 10 km towards West, turns right and walks 12 km. Which direction is he facing now?",
+    "options": [
+      "North",
+      "East",
+      "West",
+      "South"
+    ],
+    "answer": "North",
+    "explanation": "Turning right from West leads directly towards North."
+  },
+  {
+    "id": 171,
+    "type": "logical",
+    "topic": "Blood Relations",
+    "question": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph was it?",
+    "options": [
+      "Himself",
+      "His own son",
+      "His nephew",
+      "His father"
+    ],
+    "answer": "His own son",
+    "explanation": "'My father's son' with no siblings means the speaker himself. Thus, the man in the photo is his own son."
+  },
+  {
+    "id": 172,
+    "type": "logical",
+    "topic": "Blood Relations",
+    "question": "A is the mother of B. C is the father of A. D is the mother of C. How is A related to D?",
+    "options": [
+      "Mother",
+      "Daughter",
+      "Granddaughter",
+      "Grandmother"
+    ],
+    "answer": "Granddaughter",
+    "explanation": "C is D's son, and A is C's daughter. Therefore, A is D's granddaughter."
+  },
+  {
+    "id": 173,
+    "type": "logical",
+    "topic": "Blood Relations",
+    "question": "P is the brother of Q. R is the sister of Q. S is the father of R. How is P related to S?",
+    "options": [
+      "Uncle",
+      "Nephew",
+      "Brother",
+      "Son"
+    ],
+    "answer": "Son",
+    "explanation": "P, Q, and R are siblings, and S is their father. Therefore, P is S's son."
+  },
+  {
+    "id": 174,
+    "type": "logical",
+    "topic": "Blood Relations",
+    "question": "Introducing a boy, a girl said, 'He is the son of the daughter of the father of my uncle.' How is the boy related to the girl?",
+    "options": [
+      "Uncle",
+      "Brother",
+      "Nephew",
+      "Son-in-law"
+    ],
+    "answer": "Brother",
+    "explanation": "Father of uncle = grandfather; daughter of grandfather = mother; son of mother = brother."
+  },
+  {
+    "id": 175,
+    "type": "logical",
+    "topic": "Blood Relations",
+    "question": "If X is the brother of the son of Y's son, how is X related to Y?",
+    "options": [
+      "Son",
+      "Brother",
+      "Grandson",
+      "Cousin"
+    ],
+    "answer": "Grandson",
+    "explanation": "Son of Y's son is Y's grandson, and his brother X is also Y's grandson."
+  },
+  {
+    "id": 181,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: ABUNDANT",
+    "options": [
+      "Plentiful",
+      "Scarce",
+      "Meager",
+      "Rare"
+    ],
+    "answer": "Plentiful",
+    "explanation": "'ABUNDANT' means plentiful."
+  },
+  {
+    "id": 182,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: BENEVOLENT",
+    "options": [
+      "Hostile",
+      "Selfish",
+      "Cruel",
+      "Kind"
+    ],
+    "answer": "Kind",
+    "explanation": "'BENEVOLENT' means kind."
+  },
+  {
+    "id": 183,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: CANDID",
+    "options": [
+      "Frank",
+      "Deceptive",
+      "Guarded",
+      "Secretive"
+    ],
+    "answer": "Frank",
+    "explanation": "'CANDID' means frank."
+  },
+  {
+    "id": 184,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: DILIGENT",
+    "options": [
+      "Lazy",
+      "Negligent",
+      "Careless",
+      "Hardworking"
+    ],
+    "answer": "Hardworking",
+    "explanation": "'DILIGENT' means hardworking."
+  },
+  {
+    "id": 185,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: EPHEMERAL",
+    "options": [
+      "Short-lived",
+      "Enduring",
+      "Permanent",
+      "Eternal"
+    ],
+    "answer": "Short-lived",
+    "explanation": "'EPHEMERAL' means short-lived."
+  },
+  {
+    "id": 186,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: FRUGAL",
+    "options": [
+      "Lavish",
+      "Economical",
+      "Wasteful",
+      "Extravagant"
+    ],
+    "answer": "Economical",
+    "explanation": "'FRUGAL' means economical."
+  },
+  {
+    "id": 187,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: GREGARIOUS",
+    "options": [
+      "Introverted",
+      "Aloof",
+      "Sociable",
+      "Solitary"
+    ],
+    "answer": "Sociable",
+    "explanation": "'GREGARIOUS' means sociable."
+  },
+  {
+    "id": 188,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: HARMONY",
+    "options": [
+      "Conflict",
+      "Discord",
+      "Concord",
+      "Chaos"
+    ],
+    "answer": "Concord",
+    "explanation": "'HARMONY' means concord."
+  },
+  {
+    "id": 189,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: INEVITABLE",
+    "options": [
+      "Uncertain",
+      "Preventable",
+      "Doubtful",
+      "Unavoidable"
+    ],
+    "answer": "Unavoidable",
+    "explanation": "'INEVITABLE' means unavoidable."
+  },
+  {
+    "id": 190,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: JUBILANT",
+    "options": [
+      "Gloomy",
+      "Depressed",
+      "Sorrowful",
+      "Overjoyed"
+    ],
+    "answer": "Overjoyed",
+    "explanation": "'JUBILANT' means overjoyed."
+  },
+  {
+    "id": 191,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: KEEN",
+    "options": [
+      "Reluctant",
+      "Eager",
+      "Apathetic",
+      "Indifferent"
+    ],
+    "answer": "Eager",
+    "explanation": "'KEEN' means eager."
+  },
+  {
+    "id": 192,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: LUCID",
+    "options": [
+      "Clear",
+      "Confusing",
+      "Ambiguous",
+      "Obscure"
+    ],
+    "answer": "Clear",
+    "explanation": "'LUCID' means clear."
+  },
+  {
+    "id": 193,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: METICULOUS",
+    "options": [
+      "Reckless",
+      "Hasty",
+      "Careful",
+      "Sloppy"
+    ],
+    "answer": "Careful",
+    "explanation": "'METICULOUS' means careful."
+  },
+  {
+    "id": 194,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: NOVICE",
+    "options": [
+      "Master",
+      "Expert",
+      "Veteran",
+      "Beginner"
+    ],
+    "answer": "Beginner",
+    "explanation": "'NOVICE' means beginner."
+  },
+  {
+    "id": 195,
+    "type": "verbal",
+    "topic": "Synonyms",
+    "question": "Choose the word nearest in meaning to: OBSOLETE",
+    "options": [
+      "Current",
+      "Outdated",
+      "Contemporary",
+      "Modern"
+    ],
+    "answer": "Outdated",
+    "explanation": "'OBSOLETE' means outdated."
+  },
+  {
+    "id": 196,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: AMPLIFY",
+    "options": [
+      "Reduce",
+      "Expand",
+      "Increase",
+      "Magnify"
+    ],
+    "answer": "Reduce",
+    "explanation": "The opposite of 'AMPLIFY' is 'Reduce'."
+  },
+  {
+    "id": 197,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: BARREN",
+    "options": [
+      "Desolate",
+      "Fertile",
+      "Arid",
+      "Sterile"
+    ],
+    "answer": "Fertile",
+    "explanation": "The opposite of 'BARREN' is 'Fertile'."
+  },
+  {
+    "id": 198,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: CONCEAL",
+    "options": [
+      "Mask",
+      "Reveal",
+      "Hide",
+      "Disguise"
+    ],
+    "answer": "Reveal",
+    "explanation": "The opposite of 'CONCEAL' is 'Reveal'."
+  },
+  {
+    "id": 199,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: DORMANT",
+    "options": [
+      "Latent",
+      "Sleeping",
+      "Inactive",
+      "Active"
+    ],
+    "answer": "Active",
+    "explanation": "The opposite of 'DORMANT' is 'Active'."
+  },
+  {
+    "id": 200,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: EXPLICIT",
+    "options": [
+      "Vague",
+      "Clear",
+      "Specific",
+      "Direct"
+    ],
+    "answer": "Vague",
+    "explanation": "The opposite of 'EXPLICIT' is 'Vague'."
+  },
+  {
+    "id": 201,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: FRAGILE",
+    "options": [
+      "Sturdy",
+      "Weak",
+      "Brittle",
+      "Delicate"
+    ],
+    "answer": "Sturdy",
+    "explanation": "The opposite of 'FRAGILE' is 'Sturdy'."
+  },
+  {
+    "id": 202,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: GENUINE",
+    "options": [
+      "Fake",
+      "Real",
+      "Sincere",
+      "Authentic"
+    ],
+    "answer": "Fake",
+    "explanation": "The opposite of 'GENUINE' is 'Fake'."
+  },
+  {
+    "id": 203,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: HOSTILE",
+    "options": [
+      "Antagonistic",
+      "Aggressive",
+      "Bitter",
+      "Friendly"
+    ],
+    "answer": "Friendly",
+    "explanation": "The opposite of 'HOSTILE' is 'Friendly'."
+  },
+  {
+    "id": 204,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: IMPARTIAL",
+    "options": [
+      "Biased",
+      "Fair",
+      "Objective",
+      "Neutral"
+    ],
+    "answer": "Biased",
+    "explanation": "The opposite of 'IMPARTIAL' is 'Biased'."
+  },
+  {
+    "id": 205,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: LENIENT",
+    "options": [
+      "Gentle",
+      "Merciful",
+      "Strict",
+      "Tolerant"
+    ],
+    "answer": "Strict",
+    "explanation": "The opposite of 'LENIENT' is 'Strict'."
+  },
+  {
+    "id": 206,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: MITIGATE",
+    "options": [
+      "Alleviate",
+      "Ease",
+      "Aggravate",
+      "Lessen"
+    ],
+    "answer": "Aggravate",
+    "explanation": "The opposite of 'MITIGATE' is 'Aggravate'."
+  },
+  {
+    "id": 207,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: OPTIMISTIC",
+    "options": [
+      "Positive",
+      "Pessimistic",
+      "Hopeful",
+      "Confident"
+    ],
+    "answer": "Pessimistic",
+    "explanation": "The opposite of 'OPTIMISTIC' is 'Pessimistic'."
+  },
+  {
+    "id": 208,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: PROFOUND",
+    "options": [
+      "Deep",
+      "Thoughtful",
+      "Superficial",
+      "Intense"
+    ],
+    "answer": "Superficial",
+    "explanation": "The opposite of 'PROFOUND' is 'Superficial'."
+  },
+  {
+    "id": 209,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: RELUCTANT",
+    "options": [
+      "Hesitant",
+      "Eager",
+      "Averse",
+      "Unwilling"
+    ],
+    "answer": "Eager",
+    "explanation": "The opposite of 'RELUCTANT' is 'Eager'."
+  },
+  {
+    "id": 210,
+    "type": "verbal",
+    "topic": "Antonyms",
+    "question": "Choose the word opposite in meaning to: TRANSPARENT",
+    "options": [
+      "Clear",
+      "See-through",
+      "Lucid",
+      "Opaque"
+    ],
+    "answer": "Opaque",
+    "explanation": "The opposite of 'TRANSPARENT' is 'Opaque'."
+  },
+  {
+    "id": 211,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "Neither the teacher nor the students _____ present in the hall.",
+    "options": [
+      "has been",
+      "were",
+      "was",
+      "is"
+    ],
+    "answer": "were",
+    "explanation": "With 'neither...nor', the verb agrees with the nearer subject ('students', plural -> 'were')."
+  },
+  {
+    "id": 212,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "She has been living in Chennai _____ 2018.",
+    "options": [
+      "for",
+      "since",
+      "by",
+      "from"
+    ],
+    "answer": "since",
+    "explanation": "'Since' is used with a specific point in time (2018)."
+  },
+  {
+    "id": 213,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "Each of the players _____ given a certificate.",
+    "options": [
+      "have been",
+      "are",
+      "were",
+      "was"
+    ],
+    "answer": "was",
+    "explanation": "'Each' is singular and takes a singular verb ('was')."
+  },
+  {
+    "id": 214,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "He is senior _____ me by three years.",
+    "options": [
+      "than",
+      "from",
+      "to",
+      "over"
+    ],
+    "answer": "to",
+    "explanation": "Adjectives ending in '-ior' (senior, junior, superior) take the preposition 'to'."
+  },
+  {
+    "id": 215,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "If I _____ a bird, I would fly across the ocean.",
+    "options": [
+      "were",
+      "had been",
+      "am",
+      "was"
+    ],
+    "answer": "were",
+    "explanation": "In hypothetical conditional sentences, 'were' is used with 'I'."
+  },
+  {
+    "id": 216,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "The committee _____ divided in their opinions.",
+    "options": [
+      "has",
+      "was",
+      "were",
+      "is"
+    ],
+    "answer": "were",
+    "explanation": "When a collective noun acts as individuals ('their opinions'), a plural verb ('were') is used."
+  },
+  {
+    "id": 217,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "Hardly had he reached the station _____ the train left.",
+    "options": [
+      "when",
+      "then",
+      "than",
+      "while"
+    ],
+    "answer": "when",
+    "explanation": "'Hardly...when' is the standard correlative conjunction pair."
+  },
+  {
+    "id": 218,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "One must always keep _____ promises.",
+    "options": [
+      "their",
+      "her",
+      "his",
+      "one's"
+    ],
+    "answer": "one's",
+    "explanation": "The indefinite pronoun 'one' is followed by 'one's'."
+  },
+  {
+    "id": 219,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "She prefers coffee _____ tea.",
+    "options": [
+      "over",
+      "from",
+      "to",
+      "than"
+    ],
+    "answer": "to",
+    "explanation": "'Prefer' takes the preposition 'to'."
+  },
+  {
+    "id": 220,
+    "type": "verbal",
+    "topic": "Grammar & Usage",
+    "question": "Mathematics _____ my favorite subject in school.",
+    "options": [
+      "have been",
+      "are",
+      "is",
+      "were"
+    ],
+    "answer": "is",
+    "explanation": "'Mathematics' is singular in form and meaning here, requiring 'is'."
+  },
+  {
+    "id": 221,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 20, Q2 = 36, Q3 = 54, Q4 = 27. What percentage of total annual sales occurred in Q4?",
+    "options": [
+      "19.7%",
+      "24.9%",
+      "23.6%",
+      "15.2%"
+    ],
+    "answer": "19.7%",
+    "explanation": "Total sales = 137. Q4 share = (27/137) × 100 = 19.7%."
+  },
+  {
+    "id": 222,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 57, Q2 = 44, Q3 = 72, Q4 = 60. What percentage of total annual sales occurred in Q3?",
+    "options": [
+      "36.1%",
+      "37.1%",
+      "26.4%",
+      "30.9%"
+    ],
+    "answer": "30.9%",
+    "explanation": "Total sales = 233. Q3 share = (72/233) × 100 = 30.9%."
+  },
+  {
+    "id": 223,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 50, Q2 = 21, Q3 = 59, Q4 = 76. What percentage of total annual sales occurred in Q3?",
+    "options": [
+      "34.3%",
+      "28.6%",
+      "24.1%",
+      "33.8%"
+    ],
+    "answer": "28.6%",
+    "explanation": "Total sales = 206. Q3 share = (59/206) × 100 = 28.6%."
+  },
+  {
+    "id": 224,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 60, Q2 = 72, Q3 = 49, Q4 = 78. What percentage of total annual sales occurred in Q3?",
+    "options": [
+      "24.1%",
+      "14.4%",
+      "18.9%",
+      "22.7%"
+    ],
+    "answer": "18.9%",
+    "explanation": "Total sales = 259. Q3 share = (49/259) × 100 = 18.9%."
+  },
+  {
+    "id": 225,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 22, Q2 = 80, Q3 = 22, Q4 = 39. What percentage of total annual sales occurred in Q4?",
+    "options": [
+      "29.1%",
+      "19.4%",
+      "28.7%",
+      "23.9%"
+    ],
+    "answer": "23.9%",
+    "explanation": "Total sales = 163. Q4 share = (39/163) × 100 = 23.9%."
+  },
+  {
+    "id": 226,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 76, Q2 = 54, Q3 = 28, Q4 = 44. What percentage of total annual sales occurred in Q4?",
+    "options": [
+      "21.8%",
+      "27.0%",
+      "26.2%",
+      "17.3%"
+    ],
+    "answer": "21.8%",
+    "explanation": "Total sales = 202. Q4 share = (44/202) × 100 = 21.8%."
+  },
+  {
+    "id": 227,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 57, Q2 = 67, Q3 = 66, Q4 = 29. What percentage of total annual sales occurred in Q4?",
+    "options": [
+      "15.8%",
+      "8.7%",
+      "18.4%",
+      "13.2%"
+    ],
+    "answer": "13.2%",
+    "explanation": "Total sales = 219. Q4 share = (29/219) × 100 = 13.2%."
+  },
+  {
+    "id": 228,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 80, Q2 = 80, Q3 = 37, Q4 = 22. What percentage of total annual sales occurred in Q3?",
+    "options": [
+      "16.9%",
+      "12.4%",
+      "20.3%",
+      "22.1%"
+    ],
+    "answer": "16.9%",
+    "explanation": "Total sales = 219. Q3 share = (37/219) × 100 = 16.9%."
+  },
+  {
+    "id": 229,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 80, Q2 = 35, Q3 = 74, Q4 = 43. What percentage of total annual sales occurred in Q1?",
+    "options": [
+      "34.5%",
+      "39.7%",
+      "41.4%",
+      "30.0%"
+    ],
+    "answer": "34.5%",
+    "explanation": "Total sales = 232. Q1 share = (80/232) × 100 = 34.5%."
+  },
+  {
+    "id": 230,
+    "type": "data_interpretation",
+    "topic": "Quarterly Sales",
+    "question": "A company's sales (in ₹ lakhs) across four quarters are: Q1 = 23, Q2 = 45, Q3 = 37, Q4 = 32. What percentage of total annual sales occurred in Q1?",
+    "options": [
+      "22.0%",
+      "12.3%",
+      "16.8%",
+      "20.2%"
+    ],
+    "answer": "16.8%",
+    "explanation": "Total sales = 137. Q1 share = (23/137) × 100 = 16.8%."
+  }
+]
